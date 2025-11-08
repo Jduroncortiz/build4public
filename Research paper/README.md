@@ -1,0 +1,51 @@
+# IMPORTANT! How to work on the paper.
+Always always ALWAYS fetch changes BEFORE you start working and making changes. If you are done **commit __and push__** all changes to main. **Pushed changes must be compilable**. If they are not compilable and you push your changes, you make it **impossible for the next person to work on the paper**. If you really can't get it to compile, please make a separate branch and push the changes there. You can finish it later then. If there are any issues with git, please contact Joren.
+
+I personally suggest using github desktop in combination with an ssh key submitted to gitlab. If you do not know how to do this, please contact Joren.
+
+
+
+
+
+## IB3 Paper LaTeX template
+This repo holds a IB3 template for the FIIW. The `fiiw.sty` file provides the package with all layout specifications. All other files are a preview implementation for a IB3 paper.
+
+### Usage
+Include `\usepackage[groept]{fiiw}` in your main tex file. For usage on an other campus replace replace `groept` with your campus name. Curently campus `groept`, `denayer`, `gent`, `geel` and `brugge` are supported.
+Extra options can be added like : `noacknowledgements`, `noabstract`, `noextendedabstract`, `nolistoffigures`, `nolistoftables`, `nolistofsymbols`
+The fiiw-package expects some basic information like thesis title, student names,... to be set. Check the basic example below or the preview implementation for further info.
+The main document language can be set with `\documentlanguage{}`, optional you can specify a different language for the cover (e.g. dutch students writing their text in english) with `\coverlanguage{}`
+
+#### Basic example (check template documents)
+```latex
+\documentclass[11pt,a4paper,oneside]{book}
+\usepackage[groept,nolistofsymbols]{fiiw}
+
+%% .tex file with acknowledgements
+\acknowledgementsfile{chapters/acknowledgements}
+%% .tex file with abstract
+\abstractENfile{chapters/abstract}
+%% .tex file with list of symbols
+\listofsymbolsfile{chapters/symbols}
+
+\documentlanguage{english}
+
+\program{Electronics Engineering}
+\title{Thesis Title}
+\subtitle{Thesis Subtitle (optional)}
+\firstnameA{Firstname}
+\lastnameA{Lastname}
+\firstnameB{Firstname2}
+\lastnameB{Lastname2}
+\academicyear{2028 - 2029}
+\supervisor{My Supervisor}
+\supervisorEmail{My.supervisor@KULeuven.be}
+
+\begin{document}
+  \preface
+
+  ...
+
+  \backcover
+\end{document}
+```

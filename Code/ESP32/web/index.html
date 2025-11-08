@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ICU floor — Admin Mode</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b1020; --card:#121a33; --muted:#8b97b3; --text:#f4f6fb; --accent:#5eead4; --accent-2:#60a5fa; --danger:#fb7185; --ok:#34d399; --warning:#f59e0b;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0; background:linear-gradient(180deg,#0a0f1c, #0e1731 60%, #0a0f1c); color:var(--text); font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif}
+    .container{max-width:1200px; margin:32px auto; padding:0 16px}
+    header{display:flex; align-items:center; justify-content:space-between; margin-bottom:20px}
+    h1{font-size: clamp(28px, 4vw, 40px); margin:0; letter-spacing:.5px}
+    .sub{color:var(--muted)}
+
+    .tabs{display:flex; gap:8px; margin-top:8px}
+    .tab{padding:8px 12px; border-radius:10px; background:#1b2547; color:var(--muted); border:1px solid rgba(255,255,255,.08); cursor:pointer; user-select:none}
+    .tab.active{color:var(--text); background:radial-gradient(900px 120px at -20% -120%, rgba(94,234,212,0.08), transparent 40%), var(--card)}
+
+    .grid{display:grid; gap:18px}
+    .section-title{display:flex; align-items:center; gap:10px; color:var(--muted); margin:6px 0 10px 4px; font-weight:600; letter-spacing:.4px}
+    .row{display:grid; grid-template-columns:repeat(12, 1fr); gap:14px}
+    @media (max-width: 1100px){ .row{grid-template-columns:repeat(8,1fr)} }
+    @media (max-width: 800px){ .row{grid-template-columns:repeat(4,1fr)} }
+
+    .card{background:radial-gradient(1200px 200px at -20% -120%, rgba(94,234,212,0.08), transparent 40%),
+                         radial-gradient(1200px 200px at 120% 120%, rgba(96,165,250,0.09), transparent 40%),
+                         var(--card);
+          border:1px solid rgba(255,255,255,.06); border-radius:16px; padding:14px 14px 16px; box-shadow:0 10px 24px rgba(0,0,0,.35)}
+    .card h3{margin:2px 0 8px; font-size:16px; letter-spacing:.3px}
+    .meta{color:var(--muted); font-size:12px}
+
+    .switch { position:relative; display:inline-block; width:46px; height:24px; vertical-align:middle}
+    .switch input{opacity:0; width:0; height:0}
+    .slider{position:absolute; cursor:pointer; inset:0; background:#2a355c; transition:.25s; border-radius:100px; border:1px solid rgba(255,255,255,.08)}
+    .slider:before{content:""; position:absolute; height:18px; width:18px; left:3px; top:2.5px; background:#c7d2fe; transition:.25s; border-radius:50%}
+    input:checked + .slider{background:linear-gradient(90deg, var(--accent), var(--accent-2))}
+    input:checked + .slider:before{transform:translateX(22px); background:white}
+
+    .kpi{display:flex; align-items:center; gap:10px; margin-top:6px}
+    .pill{padding:2px 8px; border-radius:999px; font-size:12px; background:#1b2547; color:var(--muted); border:1px solid rgba(255,255,255,.06)}
+    .val{font-size:22px; font-weight:700}
+
+    .status-dot{width:10px; height:10px; border-radius:50%}
+    .open{background:var(--ok)}
+    .closed{background:var(--danger)}
+
+    .foot{margin-top:6px; font-size:12px; color:var(--muted)}
+
+    .span-3{grid-column: span 3}
+    .span-4{grid-column: span 4}
+    .span-6{grid-column: span 6}
+    .span-12{grid-column: span 12}
+    @media (max-width:800px){ .span-3,.span-4,.span-6{grid-column: span 4} }
+
+    /* Admin panels */
+    .admin-banner{display:flex; align-items:center; gap:10px; padding:10px 12px; border-radius:12px; background:#152048; border:1px solid rgba(255,255,255,.08)}
+    .btn{padding:8px 12px; border-radius:10px; border:1px solid rgba(255,255,255,.1); background:#1b2547; color:var(--text); cursor:pointer}
+    .btn.primary{background:linear-gradient(90deg, var(--accent), var(--accent-2)); color:#031024; font-weight:700; border:none}
+    .btn.danger{background:#2e1320; border:1px solid rgba(255,255,255,.12); color:#ffd5dc}
+    .field{display:flex; flex-direction:column; gap:6px}
+    .input{background:#0f1733; border:1px solid rgba(255,255,255,.12); color:var(--text); padding:10px 12px; border-radius:10px; outline:none}
+    .inline{display:flex; gap:10px; align-items:center}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>ICU floor</h1>
+        <div class="sub">Live overview of patients, comfort & access</div>
+        <div class="tabs">
+          <div class="tab active" id="tabOverview">Overview</div>
+          <div class="tab" id="tabAdmin">Admin mode</div>
+          <div class="tab" id="tabPatient">Patient detail</div>
+        </div>
+      </div>
+      <div style="display:flex; gap:8px; align-items:center">
+        <div class="pill">Last refresh: <span id="lastRefresh">—</span></div>
+        <div class="pill" id="adminState">Admin: OFF</div>
+      </div>
+    </header>
+
+    <!-- OVERVIEW -->
+    <section id="pageOverview">
+      <div class="grid">
+        <div class="section-title">🫀 Patient monitoring</div>
+        <div class="row" id="patientsRow"></div>
+        <div class="section-title">🏠 Comfort monitoring</div>
+        <div class="row" id="comfortRow"></div>
+        <div class="section-title">🚪 Access control</div>
+        <div class="row" id="accessRow"></div>
+      </div>
+    </section>
+
+    <!-- ADMIN -->
+    <section id="pageAdmin" style="display:none">
+      <div class="admin-banner" id="adminLocked">
+        <div>🔐 Enter password to activate admin mode</div>
+        <div class="inline" style="margin-left:auto">
+          <input id="adminPass" class="input" type="password" placeholder="Password" autocomplete="current-password" />
+          <button class="btn primary" id="btnLogin">Unlock</button>
+        </div>
+      </div>
+
+      <div id="adminPanels" style="display:none; margin-top:14px">
+        <div class="admin-banner" style="justify-content:space-between">
+          <div>✅ Admin active — manual overrides will apply immediately.</div>
+          <div><button class="btn" id="btnLock">Lock</button></div>
+        </div>
+
+        <div class="grid" style="margin-top:16px">
+          <div class="section-title">🫀 Patient overrides</div>
+          <div class="row" id="adminPatients"></div>
+
+          <div class="section-title">🏠 Comfort overrides</div>
+          <div class="row" id="adminComfort"></div>
+
+          <div class="section-title">🚪 Access control overrides</div>
+          <div class="row" id="adminAccess"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PATIENT DETAIL -->
+    <section id="pagePatient" style="display:none">
+      <div class="grid">
+        <div class="section-title">🧍 Patient detail</div>
+        <div class="row">
+          <div class="card span-6">
+            <h3 id="pdName">Patient</h3>
+            <div class="meta">Real‑time electrocardiogram</div>
+            <canvas id="ecgCanvas" width="800" height="220" style="width:100%; height:220px; background:#0f1630; border-radius:12px; border:1px solid rgba(255,255,255,.06);"></canvas>
+            <div class="foot">Simulated ECG trace driven by current BPM</div>
+          </div>
+          <div class="card span-6">
+            <h3>Status</h3>
+            <div class="kpi"><div class="pill">BPM</div> <div class="val" id="pdBpm">—</div></div>
+            <div class="kpi"><div class="pill">Monitoring</div>
+              <label class="switch" title="Toggle monitoring"><input type="checkbox" id="pdToggle"><span class="slider"></span></label>
+            </div>
+            <div class="kpi"><div class="pill">Last alarm</div> <div class="val" id="pdAlarm">—</div></div>
+            <div class="foot">Alarms are recorded when BPM is outside 50–120</div>
+            <div style="margin-top:10px"><button class="btn" id="btnBack">← Back to overview</button></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    // --- Demo state (same data model as before) ---
+    const state = {
+      admin:false,
+      patients:[
+        {id:1,name:'Patient 1', monitoring:true, hr:76, lastAlarm:null},
+        {id:2,name:'Patient 2', monitoring:true, hr:82, lastAlarm:null},
+        {id:3,name:'Patient 3', monitoring:false, hr:0, lastAlarm:null},
+        {id:4,name:'Patient 4', monitoring:true, hr:71, lastAlarm:null}
+      ],
+      rooms:[ {id:1,temp:22.1,rh:45,lux:180}, {id:2,temp:21.6,rh:49,lux:210}, {id:3,temp:22.9,rh:43,lux:170}, {id:4,temp:23.4,rh:47,lux:220} ],
+      doors:[ {room:1,open:false}, {room:2,open:true}, {room:3,open:false}, {room:4,open:false} ]
+    };
+
+    // --- TABS ---
+    const tabOverview=document.getElementById('tabOverview');
+    const tabAdmin=document.getElementById('tabAdmin');
+    const tabPatient=document.getElementById('tabPatient');
+    const pageOverview=document.getElementById('pageOverview');
+    const pageAdmin=document.getElementById('pageAdmin');
+    const pagePatient=document.getElementById('pagePatient');
+
+    function setTab(which){
+      tabOverview.classList.toggle('active', which==='overview');
+      tabAdmin.classList.toggle('active', which==='admin');
+      tabPatient.classList.toggle('active', which==='patient');
+      pageOverview.style.display = which==='overview'? 'block':'none';
+      pageAdmin.style.display    = which==='admin'? 'block':'none';
+      pagePatient.style.display  = which==='patient'? 'block':'none';
+    }
+    tabOverview.onclick=()=>setTab('overview');
+    tabAdmin.onclick=()=>setTab('admin');
+
+    // --- Overview rendering (same cards) ---
+    const patientsRow=document.getElementById('patientsRow');
+    const comfortRow=document.getElementById('comfortRow');
+    const accessRow=document.getElementById('accessRow');
+
+    function patientCard(p){
+      const id = `p-${p.id}`;
+      return `<div class="card span-3 patient-card" data-open="${p.id}" id="${id}"><h3>${p.name}</h3>
+        <div class="meta">Heart activity</div>
+        <label class="switch" title="Toggle monitoring" onclick="event.stopPropagation()">
+          <input type="checkbox" ${p.monitoring?'checked':''} data-pid="${p.id}" class="toggle-monitor">
+          <span class="slider"></span>
+        </label>
+        <div class="kpi"><div class="pill">BPM</div><div class="val" data-hr="${p.id}">${p.monitoring?p.hr:'--'}</div></div>
+        <div class="foot">last minute heart rate</div></div>`
+    }
+    function comfortCard(r){
+      return `<div class="card span-3"><h3>Room ${r.id}</h3>
+        <div class="kpi"><div class="pill">Temp</div><div class="val">${r.temp.toFixed(1)}°C</div></div>
+        <div class="kpi"><div class="pill">Humidity</div><div class="val">${r.rh}%</div></div>
+        <div class="kpi"><div class="pill">Light</div><div class="val">${r.lux} lx</div></div></div>`
+    }
+    function accessCard(d){
+      const cls=d.open?'open':'closed'; const label=d.open?'OPEN':'CLOSED';
+      return `<div class="card span-3"><h3>Room ${d.room}</h3>
+        <div class="kpi"><span class="status-dot ${cls}"></span><div class="val" style="letter-spacing:.5px">${label}</div></div>
+        <div class="foot">door status</div></div>`
+    }
+
+    function renderOverview(){
+      patientsRow.innerHTML=state.patients.map(patientCard).join('');
+      comfortRow.innerHTML=state.rooms.map(comfortCard).join('');
+      accessRow.innerHTML=state.doors.map(accessCard).join('');
+
+      // open details on card click
+      document.querySelectorAll('.patient-card').forEach(el=>{
+        el.onclick=()=>openPatient(+el.dataset.open);
+      });
+
+      // toggles
+      document.querySelectorAll('.toggle-monitor').forEach(el=>{
+        el.addEventListener('change', e=>{
+          const pid=+e.target.dataset.pid; const p=state.patients.find(x=>x.id===pid);
+          if(!state.admin){ e.target.checked=p.monitoring; return alert('Admin mode required to change monitoring'); }
+          p.monitoring=e.target.checked; document.querySelector(`[data-hr="${pid}"]`).textContent=p.monitoring?p.hr:'--';
+        });
+      });
+    }
+
+    // --- Admin (unchanged from previous) ---
+    const adminPatients=document.getElementById('adminPatients');
+    const adminComfort=document.getElementById('adminComfort');
+    const adminAccess=document.getElementById('adminAccess');
+    function adminPatientCard(p){
+      return `<div class="card span-3"><h3>${p.name}</h3>
+        <div class="meta">Manual control</div>
+        <div class="inline" style="margin-top:8px">
+          <label class="switch"><input type="checkbox" ${p.monitoring?'checked':''} data-pid="${p.id}" class="admin-toggle-monitor"><span class="slider"></span></label>
+          <span class="pill">Heart monitoring</span>
+        </div>
+        <div class="inline" style="margin-top:10px"><span class="pill">Set BPM</span>
+          <input type="number" min="40" max="180" value="${p.hr}" data-phr="${p.id}" class="input" style="width:90px" />
+          <button class="btn" data-apply-hr="${p.id}">Apply</button>
+        </div></div>`
+    }
+    function adminComfortCard(r){
+      return `<div class="card span-3"><h3>Room ${r.id}</h3>
+        <div class="inline"><span class="pill">Temp</span><input type="number" step="0.1" value="${r.temp}" data-rtemp="${r.id}" class="input" style="width:100px"></div>
+        <div class="inline" style="margin-top:8px"><span class="pill">Humidity</span><input type="number" value="${r.rh}" data-rrh="${r.id}" class="input" style="width:100px"></div>
+        <div class="inline" style="margin-top:8px"><span class="pill">Light</span><input type="number" value="${r.lux}" data-rlux="${r.id}" class="input" style="width:100px"></div>
+        <button class="btn" data-apply-room="${r.id}" style="margin-top:10px">Apply</button></div>`
+    }
+    function adminAccessCard(d){
+      return `<div class="card span-3"><h3>Room ${d.room}</h3>
+        <div class="inline" style="margin-top:8px"><span class="pill">Door</span>
+          <button class="btn ${d.open?'danger':''}" data-door-toggle="${d.room}">${d.open?'Close':'Open'}</button>
+        </div></div>`
+    }
+    function renderAdmin(){
+      adminPatients.innerHTML=state.patients.map(adminPatientCard).join('');
+      adminComfort.innerHTML=state.rooms.map(adminComfortCard).join('');
+      adminAccess.innerHTML=state.doors.map(adminAccessCard).join('');
+      document.querySelectorAll('.admin-toggle-monitor').forEach(el=>{ el.onchange=(e)=>{ const id=+e.target.dataset.pid; const p=state.patients.find(x=>x.id===id); p.monitoring=e.target.checked; renderOverview(); } });
+      document.querySelectorAll('[data-apply-hr]').forEach(btn=>{ btn.onclick=()=>{ const id=+btn.dataset.applyHr; const p=state.patients.find(x=>x.id===id); const v=document.querySelector(`[data-phr="${id}"]`).value; p.hr=+v; renderOverview(); }; });
+      document.querySelectorAll('[data-apply-room]').forEach(btn=>{ btn.onclick=()=>{ const id=+btn.dataset.applyRoom; const r=state.rooms.find(x=>x.id===id); r.temp=+document.querySelector(`[data-rtemp="${id}"]`).value; r.rh=+document.querySelector(`[data-rrh="${id}"]`).value; r.lux=+document.querySelector(`[data-rlux="${id}"]`).value; renderOverview(); }; });
+      document.querySelectorAll('[data-door-toggle]').forEach(btn=>{ btn.onclick=()=>{ const room=+btn.dataset.doorToggle; const d=state.doors.find(x=>x.room===room); d.open=!d.open; renderOverview(); renderAdmin(); }; });
+    }
+
+    // --- Live updates (pause in admin) & alarms ---
+    function tick(){
+      const now=new Date(); document.getElementById('lastRefresh').textContent=now.toLocaleTimeString();
+      if(state.admin) return;
+      state.patients.forEach(p=>{
+        if(!p.monitoring) return;
+        const drift=(Math.random()*4-2); p.hr=Math.max(48,Math.min(130,Math.round(p.hr+drift)));
+        const el=document.querySelector(`[data-hr="${p.id}"]`); if(el) el.textContent=p.hr;
+        if(p.hr<50||p.hr>120){ p.lastAlarm=new Date(); updatePatientDetailIfOpen(p.id); }
+      });
+      state.rooms.forEach(r=>{ r.temp=+(r.temp+(Math.random()-.5)*0.08).toFixed(1); r.rh=Math.max(35,Math.min(65,Math.round(r.rh+(Math.random()-.5)*1))); r.lux=Math.max(80,Math.min(500,Math.round(r.lux+(Math.random()-.5)*10))); });
+      if(Math.random()<0.05){ const d=state.doors[Math.floor(Math.random()*state.doors.length)]; d.open=!d.open; }
+      comfortRow.innerHTML=state.rooms.map(comfortCard).join('');
+      accessRow.innerHTML=state.doors.map(accessCard).join('');
+    }
+
+    // --- Admin auth (demo) ---
+    const PASS='icuadmin';
+    const adminLocked=document.getElementById('adminLocked');
+    const adminPanels=document.getElementById('adminPanels');
+    const adminState=document.getElementById('adminState');
+    document.getElementById('btnLogin').onclick=()=>{ const val=document.getElementById('adminPass').value; if(val===PASS){ state.admin=true; adminLocked.style.display='none'; adminPanels.style.display='block'; adminState.textContent='Admin: ON'; renderAdmin(); alert('Admin mode enabled'); } else alert('Incorrect password'); };
+    document.getElementById('btnLock').onclick=()=>{ state.admin=false; adminLocked.style.display='flex'; adminPanels.style.display='none'; adminState.textContent='Admin: OFF'; };
+
+    // --- Patient detail page ---
+    let currentPatientId=null;
+    const pdName=document.getElementById('pdName');
+    const pdBpm=document.getElementById('pdBpm');
+    const pdAlarm=document.getElementById('pdAlarm');
+    const pdToggle=document.getElementById('pdToggle');
+    document.getElementById('btnBack').onclick=()=>{ setTab('overview'); currentPatientId=null; };
+
+    function openPatient(id){
+      currentPatientId=id; const p=state.patients.find(x=>x.id===id);
+      pdName.textContent=p.name; pdBpm.textContent=p.hr; pdToggle.checked=p.monitoring; pdToggle.onchange=(e)=>{ if(!state.admin){ e.target.checked=p.monitoring; return alert('Admin mode required'); } p.monitoring=e.target.checked; };
+      pdAlarm.textContent=p.lastAlarm? new Date(p.lastAlarm).toLocaleTimeString() : '—';
+      setTab('patient'); startECG();
+    }
+
+    function updatePatientDetailIfOpen(id){ if(currentPatientId!==id) return; const p=state.patients.find(x=>x.id===id); pdBpm.textContent=p.hr; pdAlarm.textContent=p.lastAlarm? new Date(p.lastAlarm).toLocaleTimeString() : '—'; }
+
+    // --- ECG simulation ---
+    const ecgCanvas = document.getElementById('ecgCanvas');
+    const ctx = ecgCanvas ? ecgCanvas.getContext('2d') : null;
+    let ecgAnim = null;
+    let ecgBuffer = [];
+    let ecgT = 0; // time cursor in seconds
+
+    function resizeCanvas(){
+      if(!ecgCanvas) return;
+      const w = ecgCanvas.clientWidth || 800;
+      ecgCanvas.width = Math.max(600, Math.floor(w));
+      ecgCanvas.height = 220; // fixed visual height
+    }
+
+    function resetECG(){
+      if(!ctx) return;
+      resizeCanvas();
+      const W = ecgCanvas.width; const H = ecgCanvas.height;
+      ecgBuffer = new Array(W).fill(H*0.55);
+      ecgT = 0;
+      drawECGFrame();
+    }
+
+    // Generate a plausible ECG sample based on BPM (very simple PQRST shape)
+    function ecgSample(bpm){
+      const H = ecgCanvas.height, base = H*0.55; // baseline
+      const period = 60 / Math.max(40, bpm || 60); // seconds per beat
+      const dt = 1/60; // ~60 FPS
+      ecgT += dt;
+      const t = ecgT % period;
+      let y = base + (Math.random()-0.5)*2; // noise
+      // crude P-Q-R-S-T morphology
+      if(t < 0.06){                // P wave
+        y = base - 6 * Math.sin(Math.PI * t/0.06);
+      } else if(t < 0.085){        // sharp Q dip
+        y = base + 20 * Math.sin(Math.PI*(t-0.06)/0.025);
+      } else if(t < 0.11){         // R peak
+        y = base - 70 * Math.sin(Math.PI*(t-0.085)/0.025);
+      } else if(t < 0.16){         // S return
+        y = base + 18 * Math.sin(Math.PI*(t-0.11)/0.05);
+      } else if(t < 0.36){         // T wave
+        y = base - 10 * Math.sin(Math.PI*(t-0.16)/0.20);
+      }
+      return y;
+    }
+
+    function drawECGFrame(){
+      if(!ctx) return;
+      const W = ecgCanvas.width, H = ecgCanvas.height;
+      // background
+      ctx.fillStyle = '#0f1630';
+      ctx.fillRect(0,0,W,H);
+      // grid
+      ctx.strokeStyle = 'rgba(255,255,255,.07)';
+      ctx.lineWidth = 1;
+      for(let gx=0; gx<W; gx+=40){ ctx.beginPath(); ctx.moveTo(gx,0); ctx.lineTo(gx,H); ctx.stroke(); }
+      for(let gy=0; gy<H; gy+=40){ ctx.beginPath(); ctx.moveTo(0,gy); ctx.lineTo(W,gy); ctx.stroke(); }
+      // waveform
+      ctx.strokeStyle = '#5eead4';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(0, ecgBuffer[0] || H*0.55);
+      for(let i=1;i<ecgBuffer.length;i++){ ctx.lineTo(i, ecgBuffer[i] || H*0.55); }
+      ctx.stroke();
+    }
+
+    function stepECG(){
+      if(currentPatientId==null){ cancelAnimationFrame(ecgAnim); return; }
+      const p = state.patients.find(x=>x.id===currentPatientId);
+      const W = ecgCanvas.width;
+      const sample = ecgSample(p.hr);
+      ecgBuffer.push(sample);
+      if(ecgBuffer.length > W) ecgBuffer.shift();
+      drawECGFrame();
+      ecgAnim = requestAnimationFrame(stepECG);
+    }
+
+    function startECG(){
+      resetECG();
+      if(ecgAnim) cancelAnimationFrame(ecgAnim);
+      ecgAnim = requestAnimationFrame(stepECG);
+    }
+    window.addEventListener('resize', ()=>{ if(pagePatient.style.display==='block') { resetECG(); } });
+
+    // initial render & loop
+    renderOverview();
+    setInterval(tick, 1200);
+  </script>
+</body>
+</html>

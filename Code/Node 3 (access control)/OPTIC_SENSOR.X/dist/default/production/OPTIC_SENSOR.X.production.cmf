@@ -1,0 +1,1513 @@
+%CMF
+# %PSECTS Section
+# For each object file, details of its psects are enumerated here.
+# The begining of the section is indicated by %PSECTS.  The first
+# line indicates the name of the first object file, e.g.
+#    $foo.obj
+# Each line that follows describes a psect in that object file, until
+# the next object file.  The lines that describe a psect have the
+# format:
+#    <psect name> <class name> <space> <link address> <load addresses> <length> <delta> <reloc>
+# All addresses and the length are given in unqualified hexadecimal
+# in delta units.  Any other numeric values are decimal.
+%PSECTS
+$dist/default/production\OPTIC_SENSOR.X.production.o
+ivt0x8 CODE 0 8 8 12 1 2
+cinit CODE 0 32CA 32CA 2C 1 2
+text0 CODE 0 2678 2678 34C 1 2
+text1 CODE 0 342C 342C 12 1 2
+text2 CODE 0 3048 3048 5E 1 2
+text3 CODE 0 34EA 34EA A 1 2
+text4 CODE 0 3534 3534 4 1 2
+text5 CODE 0 34F4 34F4 A 1 2
+text6 CODE 0 3538 3538 4 1 2
+text7 CODE 0 343E 343E 12 1 2
+text8 CODE 0 31C2 31C2 3A 1 2
+text9 CODE 0 331E 331E 22 1 2
+nvCOMRAM COMRAM 1 556 556 3 1 1
+text10 CODE 0 30A6 30A6 4C 1 2
+text11 CODE 0 29C4 29C4 1F2 1 2
+text12 CODE 0 2BB6 2BB6 CA 1 2
+text13 CODE 0 33A6 33A6 20 1 2
+text14 CODE 0 3522 3522 6 1 2
+text15 CODE 0 32F6 32F6 28 1 2
+text16 CODE 0 3236 3236 34 1 2
+text17 CODE 0 2D40 2D40 AE 1 2
+text18 CODE 0 2C80 2C80 C0 1 2
+text19 CODE 0 33E4 33E4 1A 1 2
+text20 CODE 0 33FE 33FE 1A 1 2
+text21 CODE 0 3528 3528 6 1 2
+text22 CODE 0 3450 3450 E 1 2
+text23 CODE 0 33C6 33C6 1E 1 2
+text24 CODE 0 2F7A 2F7A 68 1 2
+text25 CODE 0 3340 3340 22 1 2
+text26 CODE 0 3362 3362 22 1 2
+text27 CODE 0 3384 3384 22 1 2
+text28 CODE 0 31FC 31FC 3A 1 2
+text29 CODE 0 2FE2 2FE2 66 1 2
+text30 CODE 0 345E 345E E 1 2
+text31 CODE 0 346C 346C E 1 2
+text32 CODE 0 347A 347A E 1 2
+text33 CODE 0 2F0E 2F0E 6C 1 2
+text34 CODE 0 3488 3488 E 1 2
+text35 CODE 0 3496 3496 E 1 2
+text36 CODE 0 34A4 34A4 E 1 2
+text37 CODE 0 2DEE 2DEE A6 1 2
+text38 CODE 0 313A 313A 44 1 2
+text39 CODE 0 34B2 34B2 E 1 2
+text40 CODE 0 34C0 34C0 E 1 2
+text41 CODE 0 34CE 34CE E 1 2
+text42 CODE 0 3418 3418 14 1 2
+text43 CODE 0 34FE 34FE A 1 2
+text44 CODE 0 3508 3508 A 1 2
+text45 CODE 0 2E94 2E94 7A 1 2
+text46 CODE 0 317E 317E 44 1 2
+text47 CODE 0 3540 3540 2 1 2
+text48 CODE 0 34DC 34DC E 1 2
+text49 CODE 0 30F2 30F2 48 1 2
+text50 CODE 0 3512 3512 8 1 2
+text51 CODE 0 326A 326A 30 1 2
+text52 CODE 0 3542 3542 2 1 2
+text53 CODE 0 352E 352E 6 1 2
+text54 CODE 0 351A 351A 8 1 2
+text55 CODE 0 329A 329A 30 1 2
+text56 CODE 0 3544 3544 2 1 2
+text57 CODE 0 353C 353C 4 1 2
+nvBANK5 BANK5 1 580 580 12 1 1
+cstackCOMRAM COMRAM 1 52D 52D 29 1 1
+cstackBANK5 BANK5 1 592 592 6 1 1
+bssBANK5 BANK5 1 560 560 20 1 1
+smallconst SMALLCONST 0 2600 2600 78 1 2
+bssCOMRAM COMRAM 1 501 501 2C 1 1
+config CONFIG 4 300000 300000 A 1 1
+$C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_14.o
+init CODE 0 1A 1A 4 1 2
+reset_vec CODE 0 0 0 4 1 2
+config CONFIG 4 300000 300000 A 1 1
+# %UNUSED Section
+# This section enumerates the unused ranges of each CLASS. Each entry
+# is described on a single line as follows:
+#    <class name> <range> <delta>
+# Addresses given in the range are in hexadecimal and units of delta.
+%UNUSED
+RAM 598-24FF 1
+SFR 0-4FF 1
+SFR 2500-25FF 1
+BANK5 598-5FF 1
+BANK6 600-6FF 1
+BANK7 700-7FF 1
+BANK8 800-8FF 1
+BANK9 900-9FF 1
+CONST 4-7 1
+CONST 1E-25FF 1
+CONST 3546-1FFFF 1
+IDLOC 200000-20003F 1
+SMALLCONST 3546-FFFF 1
+SMALLCONST 12600-1FFFF 1
+CODE 4-7 1
+CODE 1E-25FF 1
+CODE 3546-1FFFF 1
+BANK10 A00-AFF 1
+BANK11 B00-BFF 1
+BANK12 C00-CFF 1
+BANK13 D00-DFF 1
+BANK14 E00-EFF 1
+BANK15 F00-FFF 1
+BANK16 1000-10FF 1
+BANK17 1100-11FF 1
+BANK18 1200-12FF 1
+BANK19 1300-13FF 1
+BANK20 1400-14FF 1
+BANK21 1500-15FF 1
+BANK22 1600-16FF 1
+BANK23 1700-17FF 1
+BANK24 1800-18FF 1
+BANK25 1900-19FF 1
+BANK26 1A00-1AFF 1
+BANK27 1B00-1BFF 1
+BANK28 1C00-1CFF 1
+BANK29 1D00-1DFF 1
+BANK30 1E00-1EFF 1
+BANK31 1F00-1FFF 1
+BANK32 2000-20FF 1
+BANK33 2100-21FF 1
+BANK34 2200-22FF 1
+BANK35 2300-23FF 1
+BANK36 2400-24FF 1
+BIGRAM 559-55F 1
+BIGRAM 598-24FF 1
+BIGSFR 0-4FF 1
+BIGSFR 2500-25FF 1
+COMRAM 559-55F 1
+CONFIG 30000A-300011 1
+EEDATA 380000-3803FF 1
+MEDIUMCONST 3546-FFFF 1
+MEDIUMCONST 12600-1FFFF 1
+# %LINETAB Section
+# This section enumerates the file/line to address mappings.
+# The beginning of the section is indicated by %LINETAB.
+# The first line indicates the name of the first object file, e.g.
+#   $foo.obj
+# Each line that follows describes a single mapping until the next
+# object file.  Mappings have the following format:
+#    <address> <psect name> <class name> ><line number>:<file name>
+# The address is absolute and given given in unqualified hex 
+# in delta units of the psect. All mappings within an object file
+# are in ascending order of addresses.
+# All other numeric values are in decimal.
+%LINETAB
+$dist/default/production\OPTIC_SENSOR.X.production.o
+353C text57 CODE >56:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+353C text57 CODE >57:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+353E text57 CODE >58:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+3544 text56 CODE >123:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+3544 text56 CODE >126:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+329A text55 CODE >110:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+329A text55 CODE >113:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+32AE text55 CODE >115:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+32C8 text55 CODE >117:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+351A text54 CODE >101:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+351A text54 CODE >103:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+351C text54 CODE >106:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+3520 text54 CODE >107:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+352E text53 CODE >52:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+352E text53 CODE >53:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+3532 text53 CODE >54:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+3542 text52 CODE >149:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+3542 text52 CODE >152:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+326A text51 CODE >136:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+326A text51 CODE >139:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+327E text51 CODE >141:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+3298 text51 CODE >143:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+3512 text50 CODE >127:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+3512 text50 CODE >129:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+3514 text50 CODE >132:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+3518 text50 CODE >133:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+30F2 text49 CODE >131:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/timer/src/tmr1.c
+30F2 text49 CODE >133:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/timer/src/tmr1.c
+3102 text49 CODE >135:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/timer/src/tmr1.c
+3116 text49 CODE >137:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/timer/src/tmr1.c
+3118 text49 CODE >138:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/timer/src/tmr1.c
+311C text49 CODE >139:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/timer/src/tmr1.c
+3120 text49 CODE >140:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/timer/src/tmr1.c
+312C text49 CODE >141:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/timer/src/tmr1.c
+3130 text49 CODE >142:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/timer/src/tmr1.c
+3130 text49 CODE >144:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/timer/src/tmr1.c
+3134 text49 CODE >145:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/timer/src/tmr1.c
+3138 text49 CODE >147:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/timer/src/tmr1.c
+34DC text48 CODE >48:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+34DC text48 CODE >49:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+34E8 text48 CODE >50:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+3540 text47 CODE >184:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/timer/src/tmr1.c
+3540 text47 CODE >187:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/timer/src/tmr1.c
+317E text46 CODE >166:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/timer/src/tmr1.c
+317E text46 CODE >169:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/timer/src/tmr1.c
+318E text46 CODE >172:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/timer/src/tmr1.c
+31A4 text46 CODE >174:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/timer/src/tmr1.c
+31BE text46 CODE >176:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/timer/src/tmr1.c
+31C0 text46 CODE >177:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/timer/src/tmr1.c
+2E94 text45 CODE >80:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+2E9C text45 CODE >83:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+2EB8 text45 CODE >85:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+2EBC text45 CODE >86:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+2EC0 text45 CODE >87:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+2EDC text45 CODE >89:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+2EE0 text45 CODE >90:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+2EE4 text45 CODE >91:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+2F00 text45 CODE >93:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+2F04 text45 CODE >99:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+3508 text44 CODE >131:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+3508 text44 CODE >133:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+350C text44 CODE >134:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+3510 text44 CODE >135:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+34FE text43 CODE >131:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+34FE text43 CODE >133:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+3502 text43 CODE >134:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+3506 text43 CODE >135:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+3418 text42 CODE >39:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/clock.c
+3418 text42 CODE >42:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/clock.c
+341E text42 CODE >44:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/clock.c
+3420 text42 CODE >46:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/clock.c
+3422 text42 CODE >53:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/clock.c
+3426 text42 CODE >54:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/clock.c
+3428 text42 CODE >55:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/clock.c
+342A text42 CODE >58:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/clock.c
+34CE text41 CODE >119:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+34CE text41 CODE >120:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+34DA text41 CODE >121:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+34C0 text40 CODE >145:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+34C0 text40 CODE >146:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+34CC text40 CODE >147:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+34B2 text39 CODE >171:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+34B2 text39 CODE >172:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+34BE text39 CODE >173:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+313A text38 CODE >42:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+313A text38 CODE >45:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+313C text38 CODE >49:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+313E text38 CODE >50:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+3140 text38 CODE >52:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+3150 text38 CODE >53:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+3152 text38 CODE >57:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+3154 text38 CODE >58:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+3156 text38 CODE >60:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+3166 text38 CODE >61:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+3168 text38 CODE >65:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+316A text38 CODE >66:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+316C text38 CODE >68:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+317C text38 CODE >71:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/interrupt.c
+2DEE text37 CODE >38:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2DEE text37 CODE >43:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2DF0 text37 CODE >44:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2DF2 text37 CODE >45:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2DF4 text37 CODE >46:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2DF6 text37 CODE >47:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2DF8 text37 CODE >48:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2DFA text37 CODE >52:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2DFE text37 CODE >53:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E00 text37 CODE >54:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E02 text37 CODE >55:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E04 text37 CODE >56:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E06 text37 CODE >57:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E08 text37 CODE >62:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E0A text37 CODE >63:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E0C text37 CODE >64:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E0E text37 CODE >65:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E12 text37 CODE >66:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E16 text37 CODE >67:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E1A text37 CODE >72:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E1C text37 CODE >73:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E20 text37 CODE >74:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E22 text37 CODE >75:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E24 text37 CODE >76:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E28 text37 CODE >77:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E2C text37 CODE >82:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E2E text37 CODE >83:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E32 text37 CODE >84:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E34 text37 CODE >85:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E36 text37 CODE >86:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E38 text37 CODE >87:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E3A text37 CODE >93:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E3C text37 CODE >94:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E3E text37 CODE >95:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E40 text37 CODE >96:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E42 text37 CODE >97:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E46 text37 CODE >98:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E48 text37 CODE >103:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E4A text37 CODE >104:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E4C text37 CODE >105:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E4E text37 CODE >106:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E50 text37 CODE >107:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E54 text37 CODE >108:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E56 text37 CODE >113:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E5A text37 CODE >114:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E5C text37 CODE >115:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E5E text37 CODE >116:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E60 text37 CODE >120:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E64 text37 CODE >121:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E68 text37 CODE >122:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E6C text37 CODE >123:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E70 text37 CODE >124:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E74 text37 CODE >125:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E78 text37 CODE >130:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E7C text37 CODE >131:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E7E text37 CODE >132:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E80 text37 CODE >133:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E82 text37 CODE >134:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E84 text37 CODE >135:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E86 text37 CODE >136:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E88 text37 CODE >137:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E8A text37 CODE >138:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E8C text37 CODE >139:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E8E text37 CODE >140:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E90 text37 CODE >141:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+2E92 text37 CODE >144:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/pins.c
+34A4 text36 CODE >199:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+34A4 text36 CODE >201:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+34B0 text36 CODE >202:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+3496 text35 CODE >189:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+3496 text35 CODE >191:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+34A2 text35 CODE >192:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+3488 text34 CODE >194:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+3488 text34 CODE >196:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+3494 text34 CODE >197:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+2F0E text33 CODE >50:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+2F0E text33 CODE >53:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+2F10 text33 CODE >56:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+2F14 text33 CODE >59:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+2F16 text33 CODE >62:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+2F1A text33 CODE >65:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+2F1E text33 CODE >68:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+2F20 text33 CODE >71:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+2F22 text33 CODE >74:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+2F24 text33 CODE >77:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+2F26 text33 CODE >80:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+2F28 text33 CODE >83:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+2F2C text33 CODE >86:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+2F30 text33 CODE >89:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+2F34 text33 CODE >92:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+2F38 text33 CODE >95:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+2F3A text33 CODE >98:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+2F3C text33 CODE >101:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+2F3E text33 CODE >104:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+2F40 text33 CODE >107:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+2F42 text33 CODE >110:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+2F44 text33 CODE >113:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+2F54 text33 CODE >114:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+2F64 text33 CODE >115:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+2F74 text33 CODE >118:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+2F78 text33 CODE >119:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+347A text32 CODE >199:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+347A text32 CODE >201:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+3486 text32 CODE >202:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+346C text31 CODE >189:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+346C text31 CODE >191:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+3478 text31 CODE >192:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+345E text30 CODE >194:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+345E text30 CODE >196:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+346A text30 CODE >197:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+2FE2 text29 CODE >50:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+2FE2 text29 CODE >53:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+2FE4 text29 CODE >56:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+2FE8 text29 CODE >59:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+2FEA text29 CODE >62:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+2FEC text29 CODE >65:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+2FF0 text29 CODE >68:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+2FF2 text29 CODE >71:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+2FF4 text29 CODE >74:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+2FF6 text29 CODE >77:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+2FF8 text29 CODE >80:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+2FFA text29 CODE >83:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+2FFC text29 CODE >86:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+3000 text29 CODE >89:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+3002 text29 CODE >92:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+3006 text29 CODE >95:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+3008 text29 CODE >98:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+300A text29 CODE >101:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+300C text29 CODE >104:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+300E text29 CODE >107:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+3010 text29 CODE >110:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+3012 text29 CODE >113:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+3022 text29 CODE >114:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+3032 text29 CODE >115:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+3042 text29 CODE >118:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+3046 text29 CODE >119:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+31FC text28 CODE >60:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/timer/src/tmr1.c
+31FC text28 CODE >62:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/timer/src/tmr1.c
+3200 text28 CODE >64:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/timer/src/tmr1.c
+3202 text28 CODE >70:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/timer/src/tmr1.c
+3204 text28 CODE >72:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/timer/src/tmr1.c
+3208 text28 CODE >74:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/timer/src/tmr1.c
+320C text28 CODE >75:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/timer/src/tmr1.c
+3210 text28 CODE >77:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/timer/src/tmr1.c
+321C text28 CODE >78:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/timer/src/tmr1.c
+322A text28 CODE >80:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/timer/src/tmr1.c
+322C text28 CODE >81:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/timer/src/tmr1.c
+322E text28 CODE >83:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/timer/src/tmr1.c
+3234 text28 CODE >87:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/timer/src/tmr1.c
+3384 text27 CODE >339:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+3384 text27 CODE >341:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+3398 text27 CODE >343:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+33A4 text27 CODE >345:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+3362 text26 CODE >347:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+3362 text26 CODE >349:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+3376 text26 CODE >351:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+3382 text26 CODE >353:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+3340 text25 CODE >355:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+3340 text25 CODE >357:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+3354 text25 CODE >359:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+3360 text25 CODE >361:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+2F7A text24 CODE >100:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+2F7A text24 CODE >106:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+2F7E text24 CODE >108:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+2F80 text24 CODE >110:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+2F82 text24 CODE >112:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+2F84 text24 CODE >114:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+2F86 text24 CODE >116:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+2F88 text24 CODE >118:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+2F8A text24 CODE >120:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+2F8C text24 CODE >122:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+2F90 text24 CODE >124:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+2F94 text24 CODE >126:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+2F98 text24 CODE >128:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+2F9C text24 CODE >130:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+2F9E text24 CODE >132:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+2FA2 text24 CODE >134:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+2FA4 text24 CODE >136:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+2FA8 text24 CODE >138:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+2FAA text24 CODE >140:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+2FBA text24 CODE >141:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+2FCA text24 CODE >142:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+2FDA text24 CODE >144:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+2FE0 text24 CODE >145:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+33C6 text23 CODE >38:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/system.c
+33C6 text23 CODE >40:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/system.c
+33CA text23 CODE >41:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/system.c
+33CE text23 CODE >42:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/system.c
+33D2 text23 CODE >43:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/system.c
+33D6 text23 CODE >44:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/system.c
+33DA text23 CODE >45:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/system.c
+33DE text23 CODE >46:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/system.c
+33E2 text23 CODE >47:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/system/src/system.c
+3450 text22 CODE >179:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/timer/src/tmr1.c
+3450 text22 CODE >181:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/timer/src/tmr1.c
+345C text22 CODE >182:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/timer/src/tmr1.c
+3528 text21 CODE >170:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+3528 text21 CODE >172:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+352C text21 CODE >173:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+33FE text20 CODE >82:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+33FE text20 CODE >83:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+3416 text20 CODE >84:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+33E4 text19 CODE >86:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+33E4 text19 CODE >87:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+33FC text19 CODE >88:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+2C80 text18 CODE >7:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awdiv.c
+2C80 text18 CODE >13:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awdiv.c
+2C82 text18 CODE >14:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awdiv.c
+2C90 text18 CODE >15:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awdiv.c
+2C98 text18 CODE >16:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awdiv.c
+2C9C text18 CODE >18:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awdiv.c
+2CAA text18 CODE >19:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awdiv.c
+2CB2 text18 CODE >20:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awdiv.c
+2CB6 text18 CODE >22:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awdiv.c
+2CBC text18 CODE >23:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awdiv.c
+2CCE text18 CODE >24:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awdiv.c
+2CD2 text18 CODE >25:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awdiv.c
+2CD6 text18 CODE >26:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awdiv.c
+2CDC text18 CODE >27:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awdiv.c
+2CDE text18 CODE >25:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awdiv.c
+2CEC text18 CODE >30:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awdiv.c
+2CF2 text18 CODE >31:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awdiv.c
+2D08 text18 CODE >32:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awdiv.c
+2D10 text18 CODE >33:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awdiv.c
+2D12 text18 CODE >35:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awdiv.c
+2D18 text18 CODE >36:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awdiv.c
+2D1E text18 CODE >38:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awdiv.c
+2D2E text18 CODE >39:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awdiv.c
+2D36 text18 CODE >40:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awdiv.c
+2D3E text18 CODE >41:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awdiv.c
+2D40 text17 CODE >7:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awmod.c
+2D40 text17 CODE >12:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awmod.c
+2D42 text17 CODE >13:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awmod.c
+2D50 text17 CODE >14:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awmod.c
+2D58 text17 CODE >15:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awmod.c
+2D5C text17 CODE >17:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awmod.c
+2D6A text17 CODE >18:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awmod.c
+2D72 text17 CODE >19:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awmod.c
+2D84 text17 CODE >20:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awmod.c
+2D88 text17 CODE >21:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awmod.c
+2D8C text17 CODE >22:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awmod.c
+2D92 text17 CODE >23:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awmod.c
+2D94 text17 CODE >21:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awmod.c
+2DA2 text17 CODE >26:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awmod.c
+2DB8 text17 CODE >27:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awmod.c
+2DC0 text17 CODE >28:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awmod.c
+2DC6 text17 CODE >29:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awmod.c
+2DCC text17 CODE >31:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awmod.c
+2DDC text17 CODE >32:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awmod.c
+2DE4 text17 CODE >33:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awmod.c
+2DEC text17 CODE >34:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awmod.c
+3236 text16 CODE >1:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\abs.c
+3236 text16 CODE >3:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\abs.c
+3268 text16 CODE >4:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\abs.c
+32F6 text15 CODE >248:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+32F6 text15 CODE >250:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+331C text15 CODE >251:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+3522 text14 CODE >296:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+3522 text14 CODE >298:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+3526 text14 CODE >299:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+33A6 text13 CODE >311:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+33A8 text13 CODE >313:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+33BC text13 CODE >317:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+33C4 text13 CODE >318:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/uart/src/uart1.c
+2BB6 text12 CODE >8:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\nf_fputc.c
+2BB6 text12 CODE >12:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\nf_fputc.c
+2BDA text12 CODE >13:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\nf_fputc.c
+2BE0 text12 CODE >14:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\nf_fputc.c
+2BE4 text12 CODE >15:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\nf_fputc.c
+2C38 text12 CODE >18:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\nf_fputc.c
+2C6C text12 CODE >20:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\nf_fputc.c
+2C7E text12 CODE >24:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\nf_fputc.c
+29C4 text11 CODE >1177:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\doprnt.c
+29C4 text11 CODE >1201:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\doprnt.c
+29EC text11 CODE >1202:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\doprnt.c
+29F6 text11 CODE >1204:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\doprnt.c
+2A00 text11 CODE >1205:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\doprnt.c
+2A04 text11 CODE >1291:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\doprnt.c
+2A10 text11 CODE >1361:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\doprnt.c
+2A50 text11 CODE >1404:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\doprnt.c
+2A78 text11 CODE >1406:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\doprnt.c
+2A84 text11 CODE >1408:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\doprnt.c
+2A88 text11 CODE >1409:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\doprnt.c
+2A9C text11 CODE >1411:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\doprnt.c
+2ACE text11 CODE >1412:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\doprnt.c
+2AE8 text11 CODE >1416:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\doprnt.c
+2B0A text11 CODE >1417:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\doprnt.c
+2B2A text11 CODE >1418:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\doprnt.c
+2B40 text11 CODE >1424:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\doprnt.c
+2B64 text11 CODE >1423:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\doprnt.c
+2B7A text11 CODE >1806:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\doprnt.c
+2B88 text11 CODE >1811:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\doprnt.c
+2BB4 text11 CODE >1814:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\doprnt.c
+30A6 text10 CODE >1817:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\doprnt.c
+30A6 text10 CODE >1822:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\doprnt.c
+30AA text10 CODE >1826:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\doprnt.c
+30AE text10 CODE >1830:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\doprnt.c
+30CA text10 CODE >1826:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\doprnt.c
+30EA text10 CODE >1835:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\doprnt.c
+30F0 text10 CODE >1840:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\doprnt.c
+331E text9 CODE >5:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\printf.c
+331E text9 CODE >9:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\printf.c
+3326 text9 CODE >10:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\printf.c
+333E text9 CODE >13:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\printf.c
+31C2 text8 CODE >75:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+31C6 text8 CODE >76:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+31CA text8 CODE >77:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+31DA text8 CODE >78:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+31EA text8 CODE >79:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+31FA text8 CODE >80:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+343E text7 CODE >90:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+343E text7 CODE >91:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+344E text7 CODE >92:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+3538 text6 CODE >149:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+3538 text6 CODE >152:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+353A text6 CODE >153:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+34F4 text5 CODE >137:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+34F4 text5 CODE >139:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+34F8 text5 CODE >140:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+34FC text5 CODE >141:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm1_16bit.c
+3534 text4 CODE >149:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+3534 text4 CODE >152:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+3536 text4 CODE >153:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+34EA text3 CODE >137:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+34EA text3 CODE >139:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+34EE text3 CODE >140:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+34F2 text3 CODE >141:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\mcc_generated_files/pwm/src/pwm2_16bit.c
+3048 text2 CODE >61:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+3048 text2 CODE >62:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+3066 text2 CODE >63:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+3084 text2 CODE >64:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+3090 text2 CODE >65:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+309C text2 CODE >66:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+30A0 text2 CODE >67:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+30A4 text2 CODE >68:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+342C text1 CODE >70:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+342C text1 CODE >71:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+343C text1 CODE >72:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+2678 text0 CODE >95:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+2678 text0 CODE >96:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+267C text0 CODE >97:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+2680 text0 CODE >99:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+268C text0 CODE >100:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+2698 text0 CODE >101:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+269C text0 CODE >102:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+26A0 text0 CODE >103:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+26A4 text0 CODE >105:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+26B4 text0 CODE >106:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+26C4 text0 CODE >107:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+26D4 text0 CODE >109:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+26D6 text0 CODE >110:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+26E0 text0 CODE >115:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+26F0 text0 CODE >116:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+26F2 text0 CODE >117:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+26FA text0 CODE >118:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+26FC text0 CODE >119:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+2706 text0 CODE >124:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+273A text0 CODE >125:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+2742 text0 CODE >126:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+2754 text0 CODE >127:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+2758 text0 CODE >129:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+2768 text0 CODE >130:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+2772 text0 CODE >135:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+2784 text0 CODE >136:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+2796 text0 CODE >137:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+27A0 text0 CODE >142:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+27D4 text0 CODE >143:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+27DC text0 CODE >144:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+27EE text0 CODE >145:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+27F2 text0 CODE >147:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+2804 text0 CODE >148:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+2808 text0 CODE >149:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+2812 text0 CODE >154:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+2816 text0 CODE >155:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+2836 text0 CODE >156:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+283E text0 CODE >157:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+2840 text0 CODE >158:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+284A text0 CODE >163:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+287E text0 CODE >164:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+2886 text0 CODE >165:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+2898 text0 CODE >166:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+289C text0 CODE >168:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+28AC text0 CODE >169:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+28B6 text0 CODE >174:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+28C8 text0 CODE >175:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+28DA text0 CODE >176:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+28E4 text0 CODE >181:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+2918 text0 CODE >182:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+2920 text0 CODE >183:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+2932 text0 CODE >184:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+2936 text0 CODE >186:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+2948 text0 CODE >187:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+294C text0 CODE >188:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+294E text0 CODE >189:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+2950 text0 CODE >190:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+295A text0 CODE >195:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+295E text0 CODE >196:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+2964 text0 CODE >198:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+2970 text0 CODE >198:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+297E text0 CODE >198:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+2986 text0 CODE >198:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+298E text0 CODE >198:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+2996 text0 CODE >198:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+299E text0 CODE >198:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+29A6 text0 CODE >198:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+29AE text0 CODE >198:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+29B6 text0 CODE >198:C:\Users\jduro\MPLABXProjects\OPTIC_SENSOR.X\main.c
+32CA cinit CODE >16247:C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_1.s
+32CA cinit CODE >16249:C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_1.s
+32CA cinit CODE >16252:C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_1.s
+32CA cinit CODE >16312:C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_1.s
+32CE cinit CODE >16313:C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_1.s
+32D0 cinit CODE >16314:C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_1.s
+32D0 cinit CODE >16315:C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_1.s
+32D2 cinit CODE >16316:C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_1.s
+32D4 cinit CODE >16317:C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_1.s
+32D6 cinit CODE >16320:C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_1.s
+32DA cinit CODE >16321:C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_1.s
+32DC cinit CODE >16322:C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_1.s
+32DC cinit CODE >16323:C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_1.s
+32DE cinit CODE >16324:C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_1.s
+32E0 cinit CODE >16325:C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_1.s
+32E2 cinit CODE >16333:C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_1.s
+32E4 cinit CODE >16334:C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_1.s
+32E6 cinit CODE >16335:C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_1.s
+32E8 cinit CODE >16336:C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_1.s
+32EA cinit CODE >16337:C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_1.s
+32EC cinit CODE >16338:C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_1.s
+32EE cinit CODE >16339:C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_1.s
+32F0 cinit CODE >16345:C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_1.s
+32F0 cinit CODE >16347:C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_1.s
+32F2 cinit CODE >16348:C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_1.s
+# %SYMTAB Section
+# An enumeration of all symbols in the program.
+# The beginning of the section is indicated by %SYMTAB.
+# Each line describes a single symbol as follows:
+#    <label> <value> [-]<load-adj> <class> <space> <psect> <file-name>
+# The value and load-adj are both in unqualified hexadecimal.
+# All other numeric values are in decimal.  The load-adj is the
+# quantity one needs to add to the symbol value in order to obtain the load
+# address of the symbol.  This value may be signed. If the symbol
+# was defined in a psect then <psect> will be "-". File-name
+# is the name of the object file in which the symbol was defined.
+%SYMTAB
+__end_of_PWM2_16BIT_Slice1Output2_SetInterruptHandler 346C 0 CODE 0 text30 dist/default/production\OPTIC_SENSOR.X.production.o
+___awdiv@counter 538 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+__Lmediumconst 0 0 MEDIUMCONST 0 mediumconst dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM1_16BIT_Slice1Output1_InterruptHandler 556 0 COMRAM 1 nvCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+enter_state@s 595 0 BANK5 1 cstackBANK5 dist/default/production\OPTIC_SENSOR.X.production.o
+_TMR1_OverflowCallback 589 0 BANK5 1 nvBANK5 dist/default/production\OPTIC_SENSOR.X.production.o
+_UART1_TransmitEnable 0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__Hspace_0 3546 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__Hspace_1 598 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__Hspace_2 0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__Hspace_4 60000A 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_INT1_DefaultInterruptHandler 3544 0 CODE 0 text52 dist/default/production\OPTIC_SENSOR.X.production.o
+_stop_motor 342C 0 CODE 0 text1 dist/default/production\OPTIC_SENSOR.X.production.o
+_tick_ms 509 0 COMRAM 1 bssCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_PWM2_16BIT_WritePeriodRegister 3508 0 CODE 0 text43 dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM1PIPOS 466 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM1S1CFG 46A 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM1S1P1H 46C 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM1S1P1L 46B 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM1S1P2H 46E 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM1S1P2L 46D 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM2_16BIT_Slice1Output1_SetInterruptHandler 346C 0 CODE 0 text31 dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM1CLK 461 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM1CON 469 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM1ERS 460 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM1GIE 468 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM1GIR 467 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM1LDS 462 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM1PRH 464 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM1PRL 463 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM2CLK 470 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM2CON 478 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM2ERS 46F 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM2GIE 477 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM2GIR 476 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM2LDS 471 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM2PRH 473 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM2PRL 472 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__Hibigdata 0 0 CODE 0 ibigdata dist/default/production\OPTIC_SENSOR.X.production.o
+__mediumconst 2600 0 SMALLCONST 0 smallconst dist/default/production\OPTIC_SENSOR.X.production.o
+_INT0_DefaultInterruptHandler 3544 0 CODE 0 text56 dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_PWM1_16BIT_SetSlice1Output1DutyCycleRegister 34FE 0 CODE 0 text5 dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM2PIPOS 475 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM2S1CFG 479 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM2S1P1H 47B 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM2S1P1L 47A 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM2S1P2H 47D 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM2S1P2L 47C 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_enter_state 31C2 0 CODE 0 text8 dist/default/production\OPTIC_SENSOR.X.production.o
+__Heeprom_data 0 0 EEDATA 0 eeprom_data dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_INTERRUPT_Initialize 317E 0 CODE 0 text38 dist/default/production\OPTIC_SENSOR.X.production.o
+_T1CONbits 31E 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM1_16BIT_Initialize 2F0E 0 CODE 0 text33 dist/default/production\OPTIC_SENSOR.X.production.o
+__L__absolute__ 0 0 ABS 0 __absolute__ dist/default/production\OPTIC_SENSOR.X.production.o
+TMR1_OverflowCallbackRegister@CallbackHandler 534 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+?_abs 53A 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+_elapsed_ramp_ms 33E4 0 CODE 0 text19 dist/default/production\OPTIC_SENSOR.X.production.o
+?_vfprintf 54E 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+__Lsmallconst 2600 0 SMALLCONST 0 smallconst dist/default/production\OPTIC_SENSOR.X.production.o
+_LATA 4BE 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_LATB 4BF 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_LATC 4C0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_LATD 4C1 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_LATE 4C2 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_LATF 4C3 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_WPUA 401 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_WPUB 409 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_WPUC 411 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_WPUD 419 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_WPUE 421 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_WPUF 429 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+___sp 0 0 STACK 2 stack C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_14.o
+_dbuf 560 0 BANK5 1 bssBANK5 dist/default/production\OPTIC_SENSOR.X.production.o
+_main 2678 0 CODE 0 text0 dist/default/production\OPTIC_SENSOR.X.production.o
+_prec 521 0 COMRAM 1 bssCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+abs@a 53A 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+___stack_hi 0 0 STACK 2 stack C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_14.o
+___stack_lo 0 0 STACK 2 stack C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_14.o
+start 1A 0 CODE 0 init C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_14.o
+PWM2_16BIT_WritePeriodRegister@periodCount 534 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+_TMR1_Start 0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__HbssCOMRAM 0 0 ABS 0 bssCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+INT2_SetInterruptHandler@InterruptHandler 534 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+_INT2_SetInterruptHandler 34B2 0 CODE 0 text39 dist/default/production\OPTIC_SENSOR.X.production.o
+_TMR1_PeriodGet 0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_TMR1_PeriodSet 0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_UART1_OverrunErrorCallbackRegister 3362 0 CODE 0 text26 dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_PWM2_16BIT_SetSlice1Output1DutyCycleRegister 34F4 0 CODE 0 text3 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hpowerup 0 0 CODE 0 powerup dist/default/production\OPTIC_SENSOR.X.production.o
+set_motor_pwm@duty1 536 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+set_motor_pwm@duty2 538 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_vfpfcnvrt 2BB6 0 CODE 0 text11 dist/default/production\OPTIC_SENSOR.X.production.o
+___awmod@sign 539 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_UART1_Enable 352E 0 CODE 0 text21 dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_Timer1 266A 0 SMALLCONST 0 smallconst dist/default/production\OPTIC_SENSOR.X.production.o
+__LnvCOMRAM 0 0 ABS 0 nvCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+_TMR1_Stop 0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_pendingOpening 52A 0 COMRAM 1 bssCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM2_16BIT_Slice1Output2_DefaultInterruptHandler 0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__accesstop 560 0 ABS 0 - C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_14.o
+intlevel0 0 0 CODE 0 text C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_14.o
+intlevel1 0 0 CODE 0 text C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_14.o
+intlevel2 0 0 CODE 0 text C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_14.o
+intlevel3 0 0 CODE 0 text C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_14.o
+__LbssCOMRAM 0 0 ABS 0 bssCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+__LnvFARRAM 0 0 FARRAM 0 nvFARRAM dist/default/production\OPTIC_SENSOR.X.production.o
+TMR1_CounterSet@timerVal 52D 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_stop_motor 343E 0 CODE 0 text1 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hifardata 0 0 CODE 0 ifardata dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_TMR1_OverflowCallbackRegister 345E 0 CODE 0 text22 dist/default/production\OPTIC_SENSOR.X.production.o
+_UART1_IsRxReady 0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_notch_counter 52B 0 COMRAM 1 bssCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+___awdiv@sign 539 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+__Hclrtext 0 0 ABS 0 clrtext dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_set_motor_pwm 30A6 0 CODE 0 text2 dist/default/production\OPTIC_SENSOR.X.production.o
+_vfpfcnvrt 29C4 0 CODE 0 text11 dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM1_16BIT_WritePeriodRegister 3508 0 CODE 0 text44 dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_INT1_SetInterruptHandler 34CE 0 CODE 0 text40 dist/default/production\OPTIC_SENSOR.X.production.o
+_U1ERRIE 2B3 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_U1ERRIR 2B2 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+ivt0x8_base 8 0 CODE 0 ivt0x8 dist/default/production\OPTIC_SENSOR.X.production.o
+_U1RXCHK 2A2 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_U1RXPPS 272 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_U1TXCHK 2A4 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_ACTCON AC 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_ANSELA 400 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_ANSELB 408 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_ANSELC 410 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_ANSELD 418 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_ANSELE 420 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_ANSELF 428 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_TMR1_DefaultOverflowCallback 3542 0 CODE 0 text47 dist/default/production\OPTIC_SENSOR.X.production.o
+___awdiv@dividend 534 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+___inthi_sp 0 0 STACK 2 stack C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_14.o
+___intlo_sp 0 0 STACK 2 stack C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_14.o
+_UART1_IsTxDone 0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+PWM1_16BIT_Period_SetInterruptHandler@InterruptHandler 534 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+_UART1_ParityErrorCallbackRegister 3340 0 CODE 0 text25 dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_INTERRUPT_InterruptManager 2F0E 0 CODE 0 text45 dist/default/production\OPTIC_SENSOR.X.production.o
+_UART1_FramingErrorCallbackRegister 3384 0 CODE 0 text27 dist/default/production\OPTIC_SENSOR.X.production.o
+PWM1_16BIT_Slice1Output1_SetInterruptHandler@InterruptHandler 534 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+UART1_FramingErrorCallbackRegister@callbackHandler 534 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+__Lintsave_regs 0 0 BIGRAM 1 intsave_regs dist/default/production\OPTIC_SENSOR.X.production.o
+_UART1_AutoBaudQuery 0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__Hmediumconst 0 0 MEDIUMCONST 0 mediumconst dist/default/production\OPTIC_SENSOR.X.production.o
+?_printf 592 0 BANK5 1 cstackBANK5 dist/default/production\OPTIC_SENSOR.X.production.o
+__LnvBANK5 0 0 ABS 0 nvBANK5 dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM2_16BIT_WritePeriodRegister 34FE 0 CODE 0 text43 dist/default/production\OPTIC_SENSOR.X.production.o
+___awdiv@divisor 536 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of___awdiv 2D40 0 CODE 0 text18 dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of___awmod 2DEE 0 CODE 0 text17 dist/default/production\OPTIC_SENSOR.X.production.o
+_U1FIFObits 2B0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM1_16BIT_Slice1Output2_SetInterruptHandler 3488 0 CODE 0 text34 dist/default/production\OPTIC_SENSOR.X.production.o
+_INLVLA 404 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_INLVLB 40C 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_INLVLC 414 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_INLVLD 41C 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_INLVLE 424 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_INLVLF 42C 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_UART1_Write 3522 0 CODE 0 text14 dist/default/production\OPTIC_SENSOR.X.production.o
+PWM2_16BIT_Slice1Output2_SetInterruptHandler@InterruptHandler 534 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM2_16BIT_Period_InterruptHandler 580 0 BANK5 1 nvBANK5 dist/default/production\OPTIC_SENSOR.X.production.o
+_TMR1_OverflowISR 317E 0 CODE 0 text46 dist/default/production\OPTIC_SENSOR.X.production.o
+__HnvCOMRAM 0 0 ABS 0 nvCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+_INTCON0bits 4D6 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+PWM1_16BIT_WritePeriodRegister@periodCount 534 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+_PIN_MANAGER_Initialize 2DEE 0 CODE 0 text37 dist/default/production\OPTIC_SENSOR.X.production.o
+start_initialization 32CA 0 CODE 0 cinit dist/default/production\OPTIC_SENSOR.X.production.o
+_ODCONA 402 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_ODCONB 40A 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_ODCONC 412 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_ODCOND 41A 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_ODCONE 422 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_ODCONF 42A 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_OSCFRQ B1 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_UART1_OverrunErrorCallbackRegister 3384 0 CODE 0 text26 dist/default/production\OPTIC_SENSOR.X.production.o
+__HnvFARRAM 0 0 FARRAM 0 nvFARRAM dist/default/production\OPTIC_SENSOR.X.production.o
+_UART1_Initialize 2F7A 0 CODE 0 text24 dist/default/production\OPTIC_SENSOR.X.production.o
+_pwm_duty 523 0 COMRAM 1 bssCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM2_16BIT_Slice1Output2_SetInterruptHandler 345E 0 CODE 0 text30 dist/default/production\OPTIC_SENSOR.X.production.o
+_INT0_CallBack 329A 0 CODE 0 text55 dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_INT0_DefaultInterruptHandler 3546 0 CODE 0 text56 dist/default/production\OPTIC_SENSOR.X.production.o
+___rparam_used 1 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_RB1I2C 289 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_RB2I2C 288 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_RC3I2C 287 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_RC4I2C 286 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_RD3PPS 21C 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_RF0PPS 229 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_RF3PPS 22C 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_SYSTEM_Initialize 33E4 0 CODE 0 text23 dist/default/production\OPTIC_SENSOR.X.production.o
+_INT1_CallBack 326A 0 CODE 0 text51 dist/default/production\OPTIC_SENSOR.X.production.o
+__pcstackBANK5 592 0 BANK5 1 cstackBANK5 dist/default/production\OPTIC_SENSOR.X.production.o
+_U1CON0bits 2AB 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_T1GATE 320 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_T1GCON 31F 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_U1CON1bits 2AC 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_U1BRGH 2AF 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_U1BRGL 2AE 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_U1CON0 2AB 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_U1CON1 2AC 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_U1CON2 2AD 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_U1FIFO 2B0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM1_16BIT_SetSlice1Output1DutyCycleRegister 34F4 0 CODE 0 text5 dist/default/production\OPTIC_SENSOR.X.production.o
+_UART1_AutoBaudSet 0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_INT2_DefaultInterruptHandler 0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_Timer1 2649 0 SMALLCONST 0 smallconst dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_printf 3340 0 CODE 0 text9 dist/default/production\OPTIC_SENSOR.X.production.o
+isa$xinst 0 0 ABS 0 - C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_14.o
+__end_of_PWM1_16BIT_LoadBufferRegisters 353C 0 CODE 0 text6 dist/default/production\OPTIC_SENSOR.X.production.o
+PWM2_16BIT_Period_SetInterruptHandler@InterruptHandler 534 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+fputc@fp 538 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+vfpfcnvrt@done 547 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+__Hbank5 0 0 ABS 0 bank5 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hbank6 0 0 ABS 0 bank6 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hbank7 0 0 ABS 0 bank7 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hbank8 0 0 ABS 0 bank8 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hbank9 0 0 ABS 0 bank9 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hcinit 0 0 ABS 0 cinit dist/default/production\OPTIC_SENSOR.X.production.o
+__Hconst 0 0 CONST 0 const dist/default/production\OPTIC_SENSOR.X.production.o
+__Hidata 0 0 CODE 0 idata dist/default/production\OPTIC_SENSOR.X.production.o
+__Hidloc 0 0 ABS 0 idloc dist/default/production\OPTIC_SENSOR.X.production.o
+__Hnvbit 0 0 COMRAM 1 nvbit dist/default/production\OPTIC_SENSOR.X.production.o
+__Hparam 0 0 COMRAM 1 rparam dist/default/production\OPTIC_SENSOR.X.production.o
+__Hrdata 0 0 COMRAM 1 rdata dist/default/production\OPTIC_SENSOR.X.production.o
+__Hstack 0 0 STACK 2 stack dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext0 0 0 ABS 0 text0 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext1 0 0 ABS 0 text1 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext2 0 0 ABS 0 text2 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext3 0 0 ABS 0 text3 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext4 0 0 ABS 0 text4 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext5 0 0 ABS 0 text5 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext6 0 0 ABS 0 text6 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext7 0 0 ABS 0 text7 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext8 0 0 ABS 0 text8 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext9 0 0 ABS 0 text9 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hbank10 0 0 ABS 0 bank10 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hbank11 0 0 ABS 0 bank11 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hbank12 0 0 ABS 0 bank12 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hbank13 0 0 ABS 0 bank13 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hbank14 0 0 ABS 0 bank14 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hbank15 0 0 ABS 0 bank15 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hbank16 0 0 ABS 0 bank16 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hbank17 0 0 ABS 0 bank17 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hbank18 0 0 ABS 0 bank18 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hbank19 0 0 ABS 0 bank19 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hbank20 0 0 ABS 0 bank20 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hbank21 0 0 ABS 0 bank21 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hbank22 0 0 ABS 0 bank22 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hbank23 0 0 ABS 0 bank23 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hbank24 0 0 ABS 0 bank24 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hbank25 0 0 ABS 0 bank25 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hbank26 0 0 ABS 0 bank26 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hbank27 0 0 ABS 0 bank27 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hbank28 0 0 ABS 0 bank28 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hbank29 0 0 ABS 0 bank29 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hbank30 0 0 ABS 0 bank30 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hbank31 0 0 ABS 0 bank31 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hbank32 0 0 ABS 0 bank32 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hbank33 0 0 ABS 0 bank33 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hbank34 0 0 ABS 0 bank34 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hbank35 0 0 ABS 0 bank35 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hbank36 0 0 ABS 0 bank36 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hbigbss 0 0 BIGRAM 1 bigbss dist/default/production\OPTIC_SENSOR.X.production.o
+__Hbigram 0 0 ABS 0 bigram dist/default/production\OPTIC_SENSOR.X.production.o
+__Hbigsfr 0 0 ABS 0 bigsfr dist/default/production\OPTIC_SENSOR.X.production.o
+_elapsed_ms 33FE 0 CODE 0 text20 dist/default/production\OPTIC_SENSOR.X.production.o
+__smallconst 2600 0 SMALLCONST 0 smallconst dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_UART1_ParityErrorCallbackRegister 3362 0 CODE 0 text25 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hcomram 0 0 ABS 0 comram dist/default/production\OPTIC_SENSOR.X.production.o
+__Hconfig 30000A 0 CONFIG 4 config dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_enter_state 31FC 0 CODE 0 text8 dist/default/production\OPTIC_SENSOR.X.production.o
+PWM2_16BIT_SetSlice1Output1DutyCycleRegister@registerValue 534 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+__Lbank5 0 0 ABS 0 bank5 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lbank6 0 0 ABS 0 bank6 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lbank7 0 0 ABS 0 bank7 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lbank8 0 0 ABS 0 bank8 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lbank9 0 0 ABS 0 bank9 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lcinit 0 0 ABS 0 cinit dist/default/production\OPTIC_SENSOR.X.production.o
+__Lconst 0 0 CONST 0 const dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM1_16BIT_Slice1Output2_DefaultInterruptHandler 0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__Lidata 0 0 CODE 0 idata dist/default/production\OPTIC_SENSOR.X.production.o
+__Lidloc 0 0 ABS 0 idloc dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM2_16BIT_SetSlice1Output1DutyCycleRegister 34EA 0 CODE 0 text3 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lnvbit 0 0 COMRAM 1 nvbit dist/default/production\OPTIC_SENSOR.X.production.o
+INT1_SetInterruptHandler@InterruptHandler 534 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+__Lparam 0 0 COMRAM 1 rparam dist/default/production\OPTIC_SENSOR.X.production.o
+__Lrdata 0 0 COMRAM 1 rdata dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_UART1_FramingErrorCallbackRegister 33A6 0 CODE 0 text27 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lstack 0 0 STACK 2 stack dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext0 0 0 ABS 0 text0 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext1 0 0 ABS 0 text1 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext2 0 0 ABS 0 text2 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext3 0 0 ABS 0 text3 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext4 0 0 ABS 0 text4 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext5 0 0 ABS 0 text5 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext6 0 0 ABS 0 text6 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext7 0 0 ABS 0 text7 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext8 0 0 ABS 0 text8 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext9 0 0 ABS 0 text9 dist/default/production\OPTIC_SENSOR.X.production.o
+_INT0_SetInterruptHandler 34CE 0 CODE 0 text41 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hfarbss 0 0 FARRAM 0 farbss dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM2_16BIT_Slice1Output1_DefaultInterruptHandler 0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+UART1_OverrunErrorCallbackRegister@callbackHandler 534 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_TMR1_OverflowISR 31C2 0 CODE 0 text46 dist/default/production\OPTIC_SENSOR.X.production.o
+_INTERRUPT_Initialize 313A 0 CODE 0 text38 dist/default/production\OPTIC_SENSOR.X.production.o
+__Habs1 0 0 ABS 0 abs1 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hdata 0 0 ABS 0 data dist/default/production\OPTIC_SENSOR.X.production.o
+__Hheap 0 0 HEAP 7 heap dist/default/production\OPTIC_SENSOR.X.production.o
+__Hinit 1E 0 CODE 0 init dist/default/production\OPTIC_SENSOR.X.production.o
+__Hrbit 0 0 COMRAM 1 rbit dist/default/production\OPTIC_SENSOR.X.production.o
+__Hrbss 0 0 COMRAM 1 rbss dist/default/production\OPTIC_SENSOR.X.production.o
+__Htemp 0 0 COMRAM 1 temp dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext 0 0 ABS 0 text dist/default/production\OPTIC_SENSOR.X.production.o
+__Labs1 0 0 ABS 0 abs1 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ldata 0 0 ABS 0 data dist/default/production\OPTIC_SENSOR.X.production.o
+__Lheap 0 0 HEAP 7 heap dist/default/production\OPTIC_SENSOR.X.production.o
+__Linit 1A 0 CODE 0 init dist/default/production\OPTIC_SENSOR.X.production.o
+__Lrbit 0 0 COMRAM 1 rbit dist/default/production\OPTIC_SENSOR.X.production.o
+__Lrbss 0 0 COMRAM 1 rbss dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltemp 0 0 COMRAM 1 temp dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext 0 0 ABS 0 text dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_PWM2_16BIT_LoadBufferRegisters 3538 0 CODE 0 text4 dist/default/production\OPTIC_SENSOR.X.production.o
+__pnvBANK5 580 0 BANK5 1 nvBANK5 dist/default/production\OPTIC_SENSOR.X.production.o
+__LcstackBANK5 0 0 ABS 0 cstackBANK5 dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM1_16BIT_Period_InterruptHandler 58C 0 BANK5 1 nvBANK5 dist/default/production\OPTIC_SENSOR.X.production.o
+__HcstackCOMRAM 0 0 ABS 0 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+_UART1_ErrorGet 0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__Hirdata 0 0 CODE 0 irdata dist/default/production\OPTIC_SENSOR.X.production.o
+__S0 3546 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__S1 598 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__S4 0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__S5 0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_abs 3236 0 CODE 0 text16 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hivt0x8 1A 0 CODE 0 ivt0x8 dist/default/production\OPTIC_SENSOR.X.production.o
+_CLOCK_Initialize 3418 0 CODE 0 text42 dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_INT2_SetInterruptHandler 34C0 0 CODE 0 text39 dist/default/production\OPTIC_SENSOR.X.production.o
+IVTBASEH 45E 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+IVTBASEL 45D 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+IVTBASEU 45F 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_uart1RxLastError 525 0 COMRAM 1 bssCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_UART1_Initialize 2FE2 0 CODE 0 text24 dist/default/production\OPTIC_SENSOR.X.production.o
+__pnvCOMRAM 556 0 COMRAM 1 nvCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+_UART1_DefaultFramingErrorCallback 0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__pivt0x8 8 0 CODE 0 ivt0x8 dist/default/production\OPTIC_SENSOR.X.production.o
+_ramp_timer 501 0 COMRAM 1 bssCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+_reset_ramp_timer 343E 0 CODE 0 text7 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lbigdata 0 0 BIGRAM 1 bigdata dist/default/production\OPTIC_SENSOR.X.production.o
+__Hnvrram 0 0 COMRAM 1 nvrram dist/default/production\OPTIC_SENSOR.X.production.o
+_SYSTEM_Initialize 33C6 0 CODE 0 text23 dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_TMR1_CounterSet 313A 0 CODE 0 text49 dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM2_16BIT_Period_DefaultInterruptHandler 0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_abs 326A 0 CODE 0 text16 dist/default/production\OPTIC_SENSOR.X.production.o
+_UART1_Deinitialize 0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_UART1_DefaultOverrunErrorCallback 0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_elapsed_ms 3418 0 CODE 0 text20 dist/default/production\OPTIC_SENSOR.X.production.o
+__HnvBANK5 0 0 ABS 0 nvBANK5 dist/default/production\OPTIC_SENSOR.X.production.o
+_TMR1_TickISR 34DC 0 CODE 0 text48 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hramtop 2600 0 RAM 0 ramtop dist/default/production\OPTIC_SENSOR.X.production.o
+_SWITCH_ISR 352E 0 CODE 0 text53 dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM2_16BIT_Slice1Output2_InterruptHandler 583 0 BANK5 1 nvBANK5 dist/default/production\OPTIC_SENSOR.X.production.o
+__Hrparam 0 0 COMRAM 1 rparam dist/default/production\OPTIC_SENSOR.X.production.o
+__activetblptr 3 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__Hstruct 0 0 COMRAM 1 struct dist/default/production\OPTIC_SENSOR.X.production.o
+__LbssBANK5 0 0 ABS 0 bssBANK5 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext10 0 0 ABS 0 text10 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext11 0 0 ABS 0 text11 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext12 0 0 ABS 0 text12 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext13 0 0 ABS 0 text13 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext14 0 0 ABS 0 text14 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext15 0 0 ABS 0 text15 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext16 0 0 ABS 0 text16 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext17 0 0 ABS 0 text17 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext18 0 0 ABS 0 text18 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext19 0 0 ABS 0 text19 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext20 0 0 ABS 0 text20 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext21 0 0 ABS 0 text21 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext22 0 0 ABS 0 text22 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext23 0 0 ABS 0 text23 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext24 0 0 ABS 0 text24 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext25 0 0 ABS 0 text25 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext26 0 0 ABS 0 text26 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext27 0 0 ABS 0 text27 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext28 0 0 ABS 0 text28 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext29 0 0 ABS 0 text29 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext30 0 0 ABS 0 text30 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext31 0 0 ABS 0 text31 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext32 0 0 ABS 0 text32 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext33 0 0 ABS 0 text33 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext34 0 0 ABS 0 text34 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext35 0 0 ABS 0 text35 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext36 0 0 ABS 0 text36 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext37 0 0 ABS 0 text37 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext38 0 0 ABS 0 text38 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext39 0 0 ABS 0 text39 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext40 0 0 ABS 0 text40 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext41 0 0 ABS 0 text41 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext42 0 0 ABS 0 text42 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext43 0 0 ABS 0 text43 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext44 0 0 ABS 0 text44 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext45 0 0 ABS 0 text45 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext46 0 0 ABS 0 text46 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext47 0 0 ABS 0 text47 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext48 0 0 ABS 0 text48 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext49 0 0 ABS 0 text49 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext50 0 0 ABS 0 text50 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext51 0 0 ABS 0 text51 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext52 0 0 ABS 0 text52 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext53 0 0 ABS 0 text53 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext54 0 0 ABS 0 text54 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext55 0 0 ABS 0 text55 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext56 0 0 ABS 0 text56 dist/default/production\OPTIC_SENSOR.X.production.o
+__Htext57 0 0 ABS 0 text57 dist/default/production\OPTIC_SENSOR.X.production.o
+vfpfcnvrt@fmt 541 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+_INTERRUPT_InterruptManager 2E94 0 CODE 0 text45 dist/default/production\OPTIC_SENSOR.X.production.o
+___awmod@counter 538 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+_UART1_IsTxReady$1373 534 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+_PIE1bits 49F 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PIE3bits 4A1 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PIE4bits 4A2 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PIE5bits 4A3 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PIE6bits 4A4 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PIR10bits 4B8 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_PWM1_16BIT_Period_SetInterruptHandler 34B2 0 CODE 0 text36 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext10 30A6 0 CODE 0 text10 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext11 29C4 0 CODE 0 text11 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext12 2BB6 0 CODE 0 text12 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext13 33A6 0 CODE 0 text13 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext14 3522 0 CODE 0 text14 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext15 32F6 0 CODE 0 text15 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext16 3236 0 CODE 0 text16 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext17 2D40 0 CODE 0 text17 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext18 2C80 0 CODE 0 text18 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext19 33E4 0 CODE 0 text19 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext20 33FE 0 CODE 0 text20 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext21 3528 0 CODE 0 text21 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext22 3450 0 CODE 0 text22 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext23 33C6 0 CODE 0 text23 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext24 2F7A 0 CODE 0 text24 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext25 3340 0 CODE 0 text25 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext26 3362 0 CODE 0 text26 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext27 3384 0 CODE 0 text27 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext28 31FC 0 CODE 0 text28 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext29 2FE2 0 CODE 0 text29 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext30 345E 0 CODE 0 text30 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext31 346C 0 CODE 0 text31 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext32 347A 0 CODE 0 text32 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext33 2F0E 0 CODE 0 text33 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext34 3488 0 CODE 0 text34 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext35 3496 0 CODE 0 text35 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext36 34A4 0 CODE 0 text36 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext37 2DEE 0 CODE 0 text37 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext38 313A 0 CODE 0 text38 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext39 34B2 0 CODE 0 text39 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext40 34C0 0 CODE 0 text40 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext41 34CE 0 CODE 0 text41 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext42 3418 0 CODE 0 text42 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext43 34FE 0 CODE 0 text43 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext44 3508 0 CODE 0 text44 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext45 2E94 0 CODE 0 text45 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext46 317E 0 CODE 0 text46 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext47 3540 0 CODE 0 text47 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext48 34DC 0 CODE 0 text48 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext49 30F2 0 CODE 0 text49 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext50 3512 0 CODE 0 text50 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext51 326A 0 CODE 0 text51 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext52 3542 0 CODE 0 text52 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext53 352E 0 CODE 0 text53 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext54 351A 0 CODE 0 text54 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext55 329A 0 CODE 0 text55 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext56 3544 0 CODE 0 text56 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext57 353C 0 CODE 0 text57 dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_PWM1_16BIT_Slice1Output1_SetInterruptHandler 34A4 0 CODE 0 text35 dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_PIN_MANAGER_Initialize 2E94 0 CODE 0 text37 dist/default/production\OPTIC_SENSOR.X.production.o
+___awdiv 2C80 0 CODE 0 text18 dist/default/production\OPTIC_SENSOR.X.production.o
+___awmod 2D40 0 CODE 0 text17 dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM1_16BIT_LoadBufferRegisters 3538 0 CODE 0 text6 dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_INT0_CallBack 32CA 0 CODE 0 text55 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lbank10 0 0 ABS 0 bank10 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lbank11 0 0 ABS 0 bank11 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lbank12 0 0 ABS 0 bank12 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lbank13 0 0 ABS 0 bank13 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lbank14 0 0 ABS 0 bank14 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lbank15 0 0 ABS 0 bank15 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lbank16 0 0 ABS 0 bank16 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lbank17 0 0 ABS 0 bank17 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lbank18 0 0 ABS 0 bank18 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lbank19 0 0 ABS 0 bank19 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lbank20 0 0 ABS 0 bank20 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lbank21 0 0 ABS 0 bank21 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lbank22 0 0 ABS 0 bank22 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lbank23 0 0 ABS 0 bank23 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lbank24 0 0 ABS 0 bank24 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lbank25 0 0 ABS 0 bank25 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lbank26 0 0 ABS 0 bank26 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lbank27 0 0 ABS 0 bank27 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lbank28 0 0 ABS 0 bank28 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lbank29 0 0 ABS 0 bank29 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lbank30 0 0 ABS 0 bank30 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lbank31 0 0 ABS 0 bank31 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lbank32 0 0 ABS 0 bank32 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lbank33 0 0 ABS 0 bank33 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lbank34 0 0 ABS 0 bank34 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lbank35 0 0 ABS 0 bank35 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lbank36 0 0 ABS 0 bank36 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lbigbss 0 0 BIGRAM 1 bigbss dist/default/production\OPTIC_SENSOR.X.production.o
+__Lbigram 0 0 ABS 0 bigram dist/default/production\OPTIC_SENSOR.X.production.o
+__Lbigsfr 0 0 ABS 0 bigsfr dist/default/production\OPTIC_SENSOR.X.production.o
+_INT2_InterruptHandler 516 0 COMRAM 1 bssCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM2CONbits 478 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__Lcomram 0 0 ABS 0 comram dist/default/production\OPTIC_SENSOR.X.production.o
+__Lconfig 0 0 CONFIG 4 config dist/default/production\OPTIC_SENSOR.X.production.o
+_printf 331E 0 CODE 0 text9 dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_INT1_CallBack 329A 0 CODE 0 text51 dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM2_16BIT_Slice1Output1_InterruptHandler 586 0 BANK5 1 nvBANK5 dist/default/production\OPTIC_SENSOR.X.production.o
+PWM2_16BIT_Slice1Output1_SetInterruptHandler@InterruptHandler 534 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_UART1_IsTxReady 331E 0 CODE 0 text15 dist/default/production\OPTIC_SENSOR.X.production.o
+_TMR1_CounterGet 0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_TMR1_CounterSet 30F2 0 CODE 0 text49 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lfarbss 0 0 FARRAM 0 farbss dist/default/production\OPTIC_SENSOR.X.production.o
+___inthi_stack_hi 0 0 STACK 2 stack C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_14.o
+___inthi_stack_lo 0 0 STACK 2 stack C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_14.o
+__Lfardata 0 0 FARRAM 0 fardata dist/default/production\OPTIC_SENSOR.X.production.o
+isa$std 1 0 ABS 0 - C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_14.o
+__end_of_CLOCK_Initialize 342C 0 CODE 0 text42 dist/default/production\OPTIC_SENSOR.X.production.o
+_UART1_ParityErrorHandler 50D 0 COMRAM 1 bssCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+PWM1_16BIT_SetSlice1Output1DutyCycleRegister@registerValue 534 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_UART1_Write 3528 0 CODE 0 text14 dist/default/production\OPTIC_SENSOR.X.production.o
+stackhi 0 0 ABS 0 - C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_14.o
+stacklo 0 0 ABS 0 - C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_14.o
+__end_of_PWM2_16BIT_Slice1Output1_SetInterruptHandler 347A 0 CODE 0 text31 dist/default/production\OPTIC_SENSOR.X.production.o
+_OSCCON1 AD 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_OSCCON3 AF 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_OSCTUNE B0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__Lirdata 0 0 CODE 0 irdata dist/default/production\OPTIC_SENSOR.X.production.o
+__Livt0x8 8 0 CODE 0 ivt0x8 dist/default/production\OPTIC_SENSOR.X.production.o
+_INT1_InterruptHandler 519 0 COMRAM 1 bssCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM2_16BIT_LoadBufferRegisters 3534 0 CODE 0 text4 dist/default/production\OPTIC_SENSOR.X.production.o
+_UART1_DefaultParityErrorCallback 0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_SWITCH_ISR 3534 0 CODE 0 text53 dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_reset_ramp_timer 3450 0 CODE 0 text7 dist/default/production\OPTIC_SENSOR.X.production.o
+_INT1_DefaultInterruptHandler 3542 0 CODE 0 text52 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lspace_0 0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__Lspace_1 0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__Lspace_2 0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__Lspace_4 0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__pbssCOMRAM 501 0 COMRAM 1 bssCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM1CONbits 469 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__HcstackBANK5 0 0 ABS 0 cstackBANK5 dist/default/production\OPTIC_SENSOR.X.production.o
+_state_timer 505 0 COMRAM 1 bssCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+_PIR1bits 4AF 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PIR3bits 4B1 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PIR4bits 4B2 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PIR5bits 4B3 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PIR6bits 4B4 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+vfpfcnvrt@convarg 549 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+__LcstackCOMRAM 0 0 ABS 0 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_TMR1_TickISR 34EA 0 CODE 0 text48 dist/default/production\OPTIC_SENSOR.X.production.o
+printf@ap 554 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+UART1_ParityErrorCallbackRegister@callbackHandler 534 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+end_of_initialization 32F0 0 CODE 0 cinit dist/default/production\OPTIC_SENSOR.X.production.o
+__Lnvrram 0 0 COMRAM 1 nvrram dist/default/production\OPTIC_SENSOR.X.production.o
+_UART1_Read 0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+fputc@c 536 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+___awdiv@quotient 53A 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+?___awdiv 534 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+?___awmod 534 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+vfprintf@fmt 550 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+__Hreset_vec 4 0 CODE 0 reset_vec dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM1_16BIT_Period_SetInterruptHandler 34A4 0 CODE 0 text36 dist/default/production\OPTIC_SENSOR.X.production.o
+__HbssBANK5 0 0 ABS 0 bssBANK5 dist/default/production\OPTIC_SENSOR.X.production.o
+_UART1_FramingErrorHandler 513 0 COMRAM 1 bssCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+_UART1_OverrunErrorHandler 510 0 COMRAM 1 bssCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+___awmod@dividend 534 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+_INT0_InterruptHandler 51C 0 COMRAM 1 bssCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+_UART1_IsTxReady 32F6 0 CODE 0 text15 dist/default/production\OPTIC_SENSOR.X.production.o
+_INT1_SetInterruptHandler 34C0 0 CODE 0 text40 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lramtop 2600 0 RAM 0 ramtop dist/default/production\OPTIC_SENSOR.X.production.o
+__Lrparam 0 0 COMRAM 1 rparam dist/default/production\OPTIC_SENSOR.X.production.o
+_TMR1_Deinitialize 0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__pcinit 32CA 0 CODE 0 cinit dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM1_16BIT_Slice1Output1_DefaultInterruptHandler 0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+vfpfcnvrt@ap 543 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+vfpfcnvrt@cp 548 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+vfpfcnvrt@fp 53F 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM2GIEbits 477 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext0 2678 0 CODE 0 text0 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext1 342C 0 CODE 0 text1 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext2 3048 0 CODE 0 text2 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext3 34EA 0 CODE 0 text3 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext4 3534 0 CODE 0 text4 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext5 34F4 0 CODE 0 text5 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext6 3538 0 CODE 0 text6 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext7 343E 0 CODE 0 text7 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext8 31C2 0 CODE 0 text8 dist/default/production\OPTIC_SENSOR.X.production.o
+__ptext9 331E 0 CODE 0 text9 dist/default/production\OPTIC_SENSOR.X.production.o
+_INT0_ISR 351A 0 CODE 0 text54 dist/default/production\OPTIC_SENSOR.X.production.o
+_INT1_ISR 3512 0 CODE 0 text50 dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM2GIRbits 476 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__Lstruct 0 0 COMRAM 1 struct dist/default/production\OPTIC_SENSOR.X.production.o
+vfprintf@ap 551 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+vfprintf@fp 54E 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+vfprintf@cfmt 553 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext10 0 0 ABS 0 text10 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext11 0 0 ABS 0 text11 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext12 0 0 ABS 0 text12 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext13 0 0 ABS 0 text13 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext14 0 0 ABS 0 text14 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext15 0 0 ABS 0 text15 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext16 0 0 ABS 0 text16 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext17 0 0 ABS 0 text17 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext18 0 0 ABS 0 text18 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext19 0 0 ABS 0 text19 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext20 0 0 ABS 0 text20 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext21 0 0 ABS 0 text21 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext22 0 0 ABS 0 text22 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext23 0 0 ABS 0 text23 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext24 0 0 ABS 0 text24 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext25 0 0 ABS 0 text25 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext26 0 0 ABS 0 text26 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext27 0 0 ABS 0 text27 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext28 0 0 ABS 0 text28 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext29 0 0 ABS 0 text29 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext30 0 0 ABS 0 text30 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext31 0 0 ABS 0 text31 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext32 0 0 ABS 0 text32 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext33 0 0 ABS 0 text33 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext34 0 0 ABS 0 text34 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext35 0 0 ABS 0 text35 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext36 0 0 ABS 0 text36 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext37 0 0 ABS 0 text37 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext38 0 0 ABS 0 text38 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext39 0 0 ABS 0 text39 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext40 0 0 ABS 0 text40 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext41 0 0 ABS 0 text41 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext42 0 0 ABS 0 text42 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext43 0 0 ABS 0 text43 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext44 0 0 ABS 0 text44 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext45 0 0 ABS 0 text45 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext46 0 0 ABS 0 text46 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext47 0 0 ABS 0 text47 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext48 0 0 ABS 0 text48 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext49 0 0 ABS 0 text49 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext50 0 0 ABS 0 text50 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext51 0 0 ABS 0 text51 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext52 0 0 ABS 0 text52 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext53 0 0 ABS 0 text53 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext54 0 0 ABS 0 text54 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext55 0 0 ABS 0 text55 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext56 0 0 ABS 0 text56 dist/default/production\OPTIC_SENSOR.X.production.o
+__Ltext57 0 0 ABS 0 text57 dist/default/production\OPTIC_SENSOR.X.production.o
+__ramtop 2600 0 RAM 0 ramtop C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_14.o
+_vfprintf 30A6 0 CODE 0 text10 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lpowerup 0 0 CODE 0 powerup dist/default/production\OPTIC_SENSOR.X.production.o
+__Leeprom_data 0 0 EEDATA 0 eeprom_data dist/default/production\OPTIC_SENSOR.X.production.o
+_SENSOR_ISR 353C 0 CODE 0 text57 dist/default/production\OPTIC_SENSOR.X.production.o
+_TMR1_OverflowCallbackRegister 3450 0 CODE 0 text22 dist/default/production\OPTIC_SENSOR.X.production.o
+__H__absolute__ 0 0 ABS 0 __absolute__ dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_INT0_ISR 3522 0 CODE 0 text54 dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_INT1_ISR 351A 0 CODE 0 text50 dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_TMR1_Initialize 3236 0 CODE 0 text28 dist/default/production\OPTIC_SENSOR.X.production.o
+__psmallconst 2600 0 SMALLCONST 0 smallconst dist/default/production\OPTIC_SENSOR.X.production.o
+TMR1_CounterSet@onState 531 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+__Lreset_vec 0 0 CODE 0 reset_vec dist/default/production\OPTIC_SENSOR.X.production.o
+INT0_SetInterruptHandler@InterruptHandler 534 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_vfprintf 30F2 0 CODE 0 text10 dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_PWM2_16BIT_Period_SetInterruptHandler 3488 0 CODE 0 text32 dist/default/production\OPTIC_SENSOR.X.production.o
+_SLRCONA 403 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_SLRCONB 40B 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_SLRCONC 413 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_SLRCOND 41B 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_SLRCONE 423 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_SLRCONF 42B 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+___heap_hi 0 0 ABS 0 - C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_14.o
+___heap_lo 0 0 ABS 0 - C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_14.o
+___param_bank 0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+___intlo_stack_hi 0 0 STACK 2 stack C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_14.o
+___intlo_stack_lo 0 0 STACK 2 stack C:\Users\jduro\AppData\Local\Temp\xcCs12uw.2\driver_tmp_14.o
+__Hbigdata 0 0 BIGRAM 1 bigdata dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of__initialization 32F0 0 CODE 0 cinit dist/default/production\OPTIC_SENSOR.X.production.o
+___awmod@divisor 536 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+_INT0PPS 23E 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_INT1PPS 23F 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__Libigdata 0 0 CODE 0 ibigdata dist/default/production\OPTIC_SENSOR.X.production.o
+PWM1_16BIT_Slice1Output2_SetInterruptHandler@InterruptHandler 534 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM1GIEbits 468 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_U1UIRbits 2B1 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM1GIRbits 467 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__Lclrtext 0 0 ABS 0 clrtext dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_INT0_SetInterruptHandler 34DC 0 CODE 0 text41 dist/default/production\OPTIC_SENSOR.X.production.o
+_timer1ReloadVal 527 0 COMRAM 1 bssCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM1CPRE 465 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM2CPRE 474 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__pcstackCOMRAM 52D 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+_TMR1_DefaultOverflowCallback 3540 0 CODE 0 text47 dist/default/production\OPTIC_SENSOR.X.production.o
+?_elapsed_ms 534 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+_set_motor_pwm 3048 0 CODE 0 text2 dist/default/production\OPTIC_SENSOR.X.production.o
+vfpfcnvrt@c 54D 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+putch@txData 535 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_main 29C4 0 CODE 0 text0 dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM1_16BIT_Period_DefaultInterruptHandler 0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_UART1 2649 0 SMALLCONST 0 smallconst dist/default/production\OPTIC_SENSOR.X.production.o
+?_elapsed_ramp_ms 534 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+printf@fmt 592 0 BANK5 1 cstackBANK5 dist/default/production\OPTIC_SENSOR.X.production.o
+_IOCAF 407 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_IOCAN 406 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_IOCAP 405 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_IOCBF 40F 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_IOCBN 40E 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_IOCBP 40D 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_IOCCF 417 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_IOCCN 416 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_IOCCP 415 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_IOCEF 427 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_IOCEN 426 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_IOCEP 425 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_fputc 2C80 0 CODE 0 text12 dist/default/production\OPTIC_SENSOR.X.production.o
+_OSCEN B3 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_T1CLK 321 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_T1CON 31E 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_TMR1H 31D 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_TMR1L 31C 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_TRISA 4C6 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_TRISB 4C7 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_TRISC 4C8 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_TRISD 4C9 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_TRISE 4CA 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_TRISF 4CB 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_U1P1H 2A6 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_U1P1L 2A5 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_U1P2H 2A8 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_U1P2L 2A7 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_U1P3H 2AA 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_U1P3L 2A9 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_U1RXB 2A1 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_U1TXB 2A3 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_U1UIR 2B1 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_UART1 2601 0 SMALLCONST 0 smallconst dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_putch 33C6 0 CODE 0 text13 dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_PWM2_16BIT_Initialize 3048 0 CODE 0 text29 dist/default/production\OPTIC_SENSOR.X.production.o
+__HRAM 0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__Hbss 0 0 RAM 1 bss dist/default/production\OPTIC_SENSOR.X.production.o
+__Hram 0 0 ABS 0 ram dist/default/production\OPTIC_SENSOR.X.production.o
+__Hsfr 0 0 ABS 0 sfr dist/default/production\OPTIC_SENSOR.X.production.o
+__LRAM 1 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__Lbss 0 0 RAM 1 bss dist/default/production\OPTIC_SENSOR.X.production.o
+__Lram 0 0 ABS 0 ram dist/default/production\OPTIC_SENSOR.X.production.o
+__Lsfr 0 0 ABS 0 sfr dist/default/production\OPTIC_SENSOR.X.production.o
+_TMR1_Initialize 31FC 0 CODE 0 text28 dist/default/production\OPTIC_SENSOR.X.production.o
+_flags 529 0 COMRAM 1 bssCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+_fputc 2BB6 0 CODE 0 text12 dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_PWM1_16BIT_Slice1Output2_SetInterruptHandler 3496 0 CODE 0 text34 dist/default/production\OPTIC_SENSOR.X.production.o
+_putch 33A6 0 CODE 0 text13 dist/default/production\OPTIC_SENSOR.X.production.o
+_state 52C 0 COMRAM 1 bssCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+_width 51F 0 COMRAM 1 bssCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_elapsed_ramp_ms 33FE 0 CODE 0 text19 dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_SENSOR_ISR 3540 0 CODE 0 text57 dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM1_16BIT_Slice1Output2_InterruptHandler 58F 0 BANK5 1 nvBANK5 dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_PWM1_16BIT_WritePeriodRegister 3512 0 CODE 0 text44 dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM1_16BIT_Slice1Output1_SetInterruptHandler 3496 0 CODE 0 text35 dist/default/production\OPTIC_SENSOR.X.production.o
+__initialization 32CA 0 CODE 0 cinit dist/default/production\OPTIC_SENSOR.X.production.o
+_UART1_Enable 3528 0 CODE 0 text21 dist/default/production\OPTIC_SENSOR.X.production.o
+__pbssBANK5 560 0 BANK5 1 bssBANK5 dist/default/production\OPTIC_SENSOR.X.production.o
+_TMR1_MaxCountGet 0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__Hfardata 0 0 FARRAM 0 fardata dist/default/production\OPTIC_SENSOR.X.production.o
+__Hsmallconst 2678 0 SMALLCONST 0 smallconst dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM2_16BIT_Initialize 2FE2 0 CODE 0 text29 dist/default/production\OPTIC_SENSOR.X.production.o
+_PWM2_16BIT_Period_SetInterruptHandler 347A 0 CODE 0 text32 dist/default/production\OPTIC_SENSOR.X.production.o
+__Lifardata 0 0 CODE 0 ifardata dist/default/production\OPTIC_SENSOR.X.production.o
+_U1ERRIRbits 2B2 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+_UART1_TransmitDisable 0 0 ABS 0 - dist/default/production\OPTIC_SENSOR.X.production.o
+__Hintsave_regs 0 0 BIGRAM 1 intsave_regs dist/default/production\OPTIC_SENSOR.X.production.o
+__end_of_PWM1_16BIT_Initialize 2F7A 0 CODE 0 text33 dist/default/production\OPTIC_SENSOR.X.production.o
+UART1_Write@txData 534 0 COMRAM 1 cstackCOMRAM dist/default/production\OPTIC_SENSOR.X.production.o
+# %SPLITSTAB Section
+# This section enumerates all the psect splits performed by the assembler.
+# The beginning of the section is indicated by %SPLITSTAB.
+# Each line is a record a particular split, where the parent psect is on
+# the left and the child on the right.  Note that a child psect is always
+# split form the top of the parent psect. All splits from a given parent
+# are listed in the order in which they occurred.
+%SPLITSTAB
+# %DABS Section
+# This section contains a table of all usuage of the assember
+# directive DABS in the program. Each line has the following format:
+#   <name> <space> <address> <size>
+# If the DABS was originally labelled then that shall be <name>,
+# otherwise name will be "-".  The <space> number is in decimal.
+# <address> and <size> are in byte units as unqaulified hexadecimal
+%DABS
+# %SEGMENTS Section
+# This sections enumerates the segments of the program.  Each segment
+# is described on a single line as follows:
+#    <name> <space> <link address> <file address> <size> <delta>
+# Addresses and size are in unqualified hexadecimal.  The link address
+# and size are in units of delta. The file address is in units of bytes.
+# All other numeric quantities are in decimal.
+%SEGMENTS
+ivt0x8 0 8 8 16 1
+text0 0 2678 2678 ECE 1
+reset_vec 0 0 0 4 1
+bssBANK5 1 560 560 38 1
+smallconst 0 2600 2600 78 1
+bssCOMRAM 1 501 501 58 1
+# %NOTES Section
+# This section contains data of all the note-psects.  The beginning of the section
+# is indicated by %NOTES. The first line indicates the name and decimal
+# byte-length of the first note-psect, e.g.
+#   $codecov_info_hdr 16
+# Each line that follows contains the byte-data of the psect in hexadecimal as a
+# space-separated list. These lines are limited to 16 bytes of data.
+%NOTES
