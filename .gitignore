@@ -1,0 +1,43 @@
+# Microchip MPLAB X / XC8 build & private IDE artifacts
+**/build/
+**/dist/
+**/nbproject/private/
+defmplabxtrace.log*
+*.i
+*.p1
+*.p1.d
+*.cmf
+*.hxl
+*.lst
+*.mum
+*.rlf
+*.sdb
+*.sym
+
+# Arduino / ESP32 build outputs
+.pio/
+*.elf
+*.bin
+
+# SolidWorks / CAD temporary lock & backup files
+~$*
+*.bak
+*.original
+
+# LaTeX auxiliary build outputs
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.out
+*.synctex.gz
+*.toc
+
+# OS & editor metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
