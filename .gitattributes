@@ -1,2 +1,21 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Treat Arduino sketches explicitly as C++
+*.ino linguist-language=C++
+*.h linguist-language=C
+
+# Exclude MPLAB X / XC8 compiler intermediates & IDE project makefiles from Linguist stats
+*.i linguist-generated=true
+*.p1 linguist-generated=true
+*.d linguist-generated=true
+**/build/** linguist-generated=true
+**/dist/** linguist-generated=true
+**/nbproject/** linguist-generated=true
+
+# Exclude LaTeX report template files from code language breakdown
+*.tex linguist-documentation=true
+*.sty linguist-documentation=true
+*.bib linguist-documentation=true
+"Research paper/**" linguist-documentation=true
+"Documentation/**" linguist-documentation=true
