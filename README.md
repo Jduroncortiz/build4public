@@ -1,5 +1,6 @@
 # Smart Hospital ICU Room — Distributed Embedded Monitoring & Control System
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Language: Embedded C / C++](https://img.shields.io/badge/Firmware-Embedded%20C%20%2F%20C%2B%2B-00599C.svg)](Code/)
 [![Central Node: ESP32-S3](https://img.shields.io/badge/Central%20Node-ESP32--S3-E7352C.svg)](Code/ESP32/)
 [![Peripheral MCUs: PIC18F57Q43](https://img.shields.io/badge/Peripheral%20Nodes-PIC18F57Q43-ED1C24.svg)](Code/)
@@ -9,9 +10,16 @@ Physical scale prototype and distributed embedded architecture of an automated *
 
 The system coordinates real-time patient vital-sign monitoring, environmental room-comfort regulation, and RFID-authenticated access control across dedicated **PIC18F57Q43** peripheral nodes linked wirelessly to a central **ESP32-S3** supervisory gateway with a live WebSocket web interface.
 
+> **Engineering Artifacts:**
+> - **2D Fabrication & Enclosure CAD Drawings (PDF):** [`3D model/MainNode/Drawings.pdf`](3D%20model/MainNode/Drawings.pdf) *(SolidWorks `.SLDASM` / `.SLDPRT` assemblies in [`3D model/MainNode/`](3D%20model/MainNode/))*
+> - **Technical Report & LaTeX Sources:** [`Research paper/`](Research%20paper/)
+> - **Interactive Web Supervisory UI Prototype:** [`public/prototype.html`](public/prototype.html)
+
 ---
 
 ## System Architecture
+
+![ICU Room Distributed Hardware Block Diagram](Research%20paper/images/blockschema.png)
 
 ```mermaid
 flowchart LR
@@ -87,3 +95,9 @@ build4public/
 ## Team & Context
 
 Developed at **KU Leuven — Faculty of Engineering Technology (Group T Leuven Campus)** by the **BUILD4** engineering team (Javier Durón Cortiz, Joren, Parnia, Shuaiyu, and Thomas).
+
+---
+
+## License
+
+Released under the [MIT License](LICENSE).
