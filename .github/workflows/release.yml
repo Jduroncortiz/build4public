@@ -1,0 +1,33 @@
+name: Release Assets
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  attach-cad:
+    name: Attach 2D Fabrication CAD PDF & Web Prototype
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Package & attach engineering artifacts to GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          mkdir -p /tmp/release-assets
+          cp "3D model/MainNode/Drawings.pdf" /tmp/release-assets/MainNode_Fabrication_Drawings.pdf
+          cp "public/prototype.html" /tmp/release-assets/ICU_Supervisory_Dashboard_Prototype.html
+          for i in 1 2 3 4 5; do
+            if gh release view "$TAG" >/dev/null 2>&1; then
+              gh release upload "$TAG" /tmp/release-assets/* --clobber
+              break
+            fi
+            sleep 3
+          done
